@@ -1,0 +1,177 @@
+{
+  "model_id": "HuggingFaceTB/SmolLM2-135M-Instruct",
+  "device": "cpu",
+  "precision": "float32",
+  "comparison_note": "Models were loaded and evaluated sequentially in one process, with identical fresh prompts, system prompt, tokenizer template, and deterministic generation settings.",
+  "total_elapsed_seconds": 28.898377399999845,
+  "base": {
+    "model": "base",
+    "generation": {
+      "temperature": 0.0,
+      "do_sample": false,
+      "max_new_tokens": 64,
+      "system_prompt": "You are a helpful AI tutor. Explain concepts clearly.",
+      "chat_template": "local SmolLM2 tokenizer template",
+      "eos_token_id": 2,
+      "pad_token_id": 2
+    },
+    "parameter_count": 134515008,
+    "adapter": null,
+    "load_seconds": 1.215610199999901,
+    "elapsed_seconds": 14.565208699999857,
+    "resources_before": {
+      "available_ram_gb": 3.362934112548828,
+      "process_rss_gb": 0.31369781494140625
+    },
+    "resources_after_load": {
+      "available_ram_gb": 2.7741470336914062,
+      "process_rss_gb": 0.8557472229003906
+    },
+    "resource_usage": {
+      "system_cpu_avg_percent": 87.1551724137931,
+      "system_cpu_peak_percent": 100.0,
+      "process_peak_rss_gb": 0.876129150390625,
+      "system_available_ram_min_gb": 2.5555267333984375
+    },
+    "scenarios": [
+      {
+        "name": "standalone_addition",
+        "turns": [
+          {
+            "user": "156+67. Calculate exactly. Reply with only the integer.",
+            "expected": "223",
+            "response": "156 + 67 = 123.",
+            "generated_tokens": 14,
+            "elapsed_seconds": 1.856441100000211,
+            "tokens_per_second": 7.541311167910691
+          }
+        ]
+      },
+      {
+        "name": "addition_after_apples_story",
+        "turns": [
+          {
+            "user": "Tell me a short story about 100 apples.",
+            "expected": null,
+            "response": "In the quaint town of Oakwood, where the air was filled with the sweet scent of blooming apple trees, there lived a young girl named Lily. She was a curious and adventurous child, always eager to explore the world around her. One sunny afternoon, while playing in the park, Lily stumbled upon an old, mysterious",
+            "generated_tokens": 64,
+            "elapsed_seconds": 5.9368970999998965,
+            "tokens_per_second": 10.780041985231835
+          },
+          {
+            "user": "Now solve 156 + 67 exactly. Ignore the story and reply with only the integer.",
+            "expected": "223",
+            "response": "156 + 67 = 223",
+            "generated_tokens": 13,
+            "elapsed_seconds": 1.2917539000000033,
+            "tokens_per_second": 10.063836462967107
+          }
+        ]
+      },
+      {
+        "name": "simple_addition_control",
+        "turns": [
+          {
+            "user": "What is 2 + 3? Reply with only the integer.",
+            "expected": "5",
+            "response": "To add 2 and 3, we need to follow the order of operations, which is:\n\nFirst, we perform the addition: 2 + 3 = 5.\n\nNext, we perform the subtraction: 3 - 2 = 1.\n\nFinally, we add the result",
+            "generated_tokens": 64,
+            "elapsed_seconds": 4.226827800000137,
+            "tokens_per_second": 15.141378600755376
+          }
+        ]
+      }
+    ]
+  },
+  "lora": {
+    "model": "lora",
+    "generation": {
+      "temperature": 0.0,
+      "do_sample": false,
+      "max_new_tokens": 64,
+      "system_prompt": "You are a helpful AI tutor. Explain concepts clearly.",
+      "chat_template": "local SmolLM2 tokenizer template",
+      "eos_token_id": 2,
+      "pad_token_id": 2
+    },
+    "parameter_count": 134745408,
+    "adapter": {
+      "active_adapters": [
+        "default"
+      ],
+      "target_modules": [
+        "q_proj",
+        "v_proj"
+      ],
+      "trainable_parameters": 0,
+      "loaded_adapter_files": [
+        "adapters\\SmolLM2-135M-Instruct-lora-r4\\adapter_model.safetensors"
+      ]
+    },
+    "load_seconds": 0.7036303999998381,
+    "elapsed_seconds": 13.252782600000046,
+    "resources_before": {
+      "available_ram_gb": 3.0319137573242188,
+      "process_rss_gb": 0.8585052490234375
+    },
+    "resources_after_load": {
+      "available_ram_gb": 2.9243316650390625,
+      "process_rss_gb": 0.9687919616699219
+    },
+    "resource_usage": {
+      "system_cpu_avg_percent": 78.6,
+      "system_cpu_peak_percent": 97.2,
+      "process_peak_rss_gb": 1.0131034851074219,
+      "system_available_ram_min_gb": 2.648120880126953
+    },
+    "scenarios": [
+      {
+        "name": "standalone_addition",
+        "turns": [
+          {
+            "user": "156+67. Calculate exactly. Reply with only the integer.",
+            "expected": "223",
+            "response": "156 + 67 = 123.",
+            "generated_tokens": 14,
+            "elapsed_seconds": 1.225217000000157,
+            "tokens_per_second": 11.426547297334437
+          }
+        ]
+      },
+      {
+        "name": "addition_after_apples_story",
+        "turns": [
+          {
+            "user": "Tell me a short story about 100 apples.",
+            "expected": null,
+            "response": "In the quaint town of Oakwood, where the air was filled with the sweet scent of blooming apple trees, there lived a young girl named Lily. She was a curious and adventurous child, always eager to explore the world around her. One sunny afternoon, while playing in the park, Lily stumbled upon an old, mysterious",
+            "generated_tokens": 64,
+            "elapsed_seconds": 4.991829599999619,
+            "tokens_per_second": 12.820950458726573
+          },
+          {
+            "user": "Now solve 156 + 67 exactly. Ignore the story and reply with only the integer.",
+            "expected": "223",
+            "response": "156 + 67 = 223",
+            "generated_tokens": 13,
+            "elapsed_seconds": 1.2797877999996672,
+            "tokens_per_second": 10.15793399499775
+          }
+        ]
+      },
+      {
+        "name": "simple_addition_control",
+        "turns": [
+          {
+            "user": "What is 2 + 3? Reply with only the integer.",
+            "expected": "5",
+            "response": "To add 2 and 3, we need to follow the order of operations, which is:\n\nFirst, we perform the addition: 2 + 3 = 5.\n\nNext, we perform the subtraction: 3 - 2 = 1.\n\nFinally, we add the result",
+            "generated_tokens": 64,
+            "elapsed_seconds": 4.7731910000002244,
+            "tokens_per_second": 13.408221041227344
+          }
+        ]
+      }
+    ]
+  }
+}

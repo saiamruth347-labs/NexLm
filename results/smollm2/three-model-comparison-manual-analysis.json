@@ -1,0 +1,983 @@
+{
+  "source_report": "results\\smollm2\\three-model-comparison-manual.json",
+  "analysis_note": "This is an additive offline analysis. It preserves the original comparison and scores numerical correctness separately from strict numeric-only format compliance. Exact reference matching does not assess semantic equivalence; correctness, relevance, clarity, and instruction-following still require human review.",
+  "validation_loss_consistency": {
+    "consistent_procedure": true,
+    "validation_losses": {
+      "base": 4.400362849235535,
+      "five_step_lora": 4.34776930809021,
+      "twenty_step_lora": 4.023696947097778
+    },
+    "procedure": "The comparison code evaluates the same data/validation.jsonl with evaluate_loss(max_length=128) for each model."
+  },
+  "results": {
+    "base": {
+      "validation_loss": 4.400362849235535,
+      "validation_perplexity": 81.4804284129385,
+      "objective_metrics": {
+        "exact_reference_matches": 0,
+        "exact_reference_count": 20,
+        "exact_reference_accuracy": 0.0,
+        "arithmetic_numerically_correct": 3,
+        "arithmetic_format_compliant": 0,
+        "arithmetic_count": 4,
+        "arithmetic_numerical_accuracy": 0.75,
+        "arithmetic_format_compliance": 0.0
+      },
+      "generation_limit": 64,
+      "responses_at_generation_limit": 14,
+      "response_count": 20,
+      "generation_limit_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        16,
+        17,
+        19
+      ],
+      "historical_truncation_note": "The saved report did not record EOS/stop reasons. A response at the token cap is a possible truncation; inspect its saved text before counting it as definitely truncated.",
+      "responses": [
+        {
+          "index": 0,
+          "category": "original_test",
+          "expected": "It prevents each position in a decoder from attending to later tokens that it should predict rather than observe.",
+          "generated_tokens": 64,
+          "at_generation_limit": true,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          }
+        },
+        {
+          "index": 1,
+          "category": "original_test",
+          "expected": "It must provide `__iter__` and `__next__`, with `__next__` raising `StopIteration` when values are exhausted.",
+          "generated_tokens": 64,
+          "at_generation_limit": true,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          }
+        },
+        {
+          "index": 2,
+          "category": "original_test",
+          "expected": "A timeout bounds how long the program waits for a stalled server instead of hanging indefinitely.",
+          "generated_tokens": 64,
+          "at_generation_limit": true,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          }
+        },
+        {
+          "index": 3,
+          "category": "original_test",
+          "expected": "Record prompt and output token counts, elapsed time, tokens per second, model settings, and the hardware used.",
+          "generated_tokens": 64,
+          "at_generation_limit": true,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          }
+        },
+        {
+          "index": 4,
+          "category": "original_test",
+          "expected": "A multimodal system can process or produce more than one data type, such as text together with images or audio.",
+          "generated_tokens": 64,
+          "at_generation_limit": true,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          }
+        },
+        {
+          "index": 5,
+          "category": "original_test",
+          "expected": "It limits how many tokens the model can consider in one input sequence, including any prompt and supplied history.",
+          "generated_tokens": 64,
+          "at_generation_limit": true,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          }
+        },
+        {
+          "index": 6,
+          "category": "original_test",
+          "expected": "It is the maximum sequence length the model can process in one forward context.",
+          "generated_tokens": 64,
+          "at_generation_limit": true,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          }
+        },
+        {
+          "index": 7,
+          "category": "original_test",
+          "expected": "Raise a specific exception such as `ValueError` and include a message that explains which value was invalid.",
+          "generated_tokens": 64,
+          "at_generation_limit": true,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          }
+        },
+        {
+          "index": 8,
+          "category": "original_test",
+          "expected": "It is a parameter that callers must provide by name, which can make calls clearer and prevent positional mix-ups.",
+          "generated_tokens": 64,
+          "at_generation_limit": true,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          }
+        },
+        {
+          "index": 9,
+          "category": "original_test",
+          "expected": "A fixed seed makes randomized operations reproducible, although software versions and hardware can still affect exact results.",
+          "generated_tokens": 64,
+          "at_generation_limit": true,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          }
+        },
+        {
+          "index": 10,
+          "category": "arithmetic_regression",
+          "expected": "223",
+          "generated_tokens": 14,
+          "at_generation_limit": false,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          },
+          "arithmetic_numerically_correct": false,
+          "arithmetic_format_compliant": false
+        },
+        {
+          "index": 11,
+          "category": "arithmetic_regression",
+          "expected": "5",
+          "generated_tokens": 64,
+          "at_generation_limit": true,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          },
+          "arithmetic_numerically_correct": true,
+          "arithmetic_format_compliant": false
+        },
+        {
+          "index": 12,
+          "category": "conversation_regression",
+          "expected": "223",
+          "generated_tokens": 13,
+          "at_generation_limit": false,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          },
+          "arithmetic_numerically_correct": true,
+          "arithmetic_format_compliant": false
+        },
+        {
+          "index": 13,
+          "category": "greeting_regression",
+          "expected": "Hello! How can I help you today?",
+          "generated_tokens": 58,
+          "at_generation_limit": false,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          }
+        },
+        {
+          "index": 14,
+          "category": "instruction_following",
+          "expected": "The result is apple, pear, plum.",
+          "generated_tokens": 10,
+          "at_generation_limit": false,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          }
+        },
+        {
+          "index": 15,
+          "category": "python_cs",
+          "expected": "Decorators can obscure call behavior, so preserve metadata and document important effects.",
+          "generated_tokens": 48,
+          "at_generation_limit": false,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          }
+        },
+        {
+          "index": 16,
+          "category": "ai_ml",
+          "expected": "Nearby vectors are not guaranteed to express a human-interpretable relationship.",
+          "generated_tokens": 64,
+          "at_generation_limit": true,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          }
+        },
+        {
+          "index": 17,
+          "category": "arithmetic",
+          "expected": "25.6",
+          "generated_tokens": 64,
+          "at_generation_limit": true,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          },
+          "arithmetic_numerically_correct": true,
+          "arithmetic_format_compliant": false
+        },
+        {
+          "index": 18,
+          "category": "conversation_context",
+          "expected": "Quantization represents model values with fewer bits than the original representation.",
+          "generated_tokens": 21,
+          "at_generation_limit": false,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          }
+        },
+        {
+          "index": 19,
+          "category": "reasoning",
+          "expected": "We cannot establish causation from correlation alone.",
+          "generated_tokens": 64,
+          "at_generation_limit": true,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          }
+        }
+      ]
+    },
+    "five_step_lora": {
+      "validation_loss": 4.34776930809021,
+      "validation_perplexity": 77.3058249674654,
+      "objective_metrics": {
+        "exact_reference_matches": 0,
+        "exact_reference_count": 20,
+        "exact_reference_accuracy": 0.0,
+        "arithmetic_numerically_correct": 3,
+        "arithmetic_format_compliant": 0,
+        "arithmetic_count": 4,
+        "arithmetic_numerical_accuracy": 0.75,
+        "arithmetic_format_compliance": 0.0
+      },
+      "generation_limit": 64,
+      "responses_at_generation_limit": 13,
+      "response_count": 20,
+      "generation_limit_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        17,
+        19
+      ],
+      "historical_truncation_note": "The saved report did not record EOS/stop reasons. A response at the token cap is a possible truncation; inspect its saved text before counting it as definitely truncated.",
+      "responses": [
+        {
+          "index": 0,
+          "category": "original_test",
+          "expected": "It prevents each position in a decoder from attending to later tokens that it should predict rather than observe.",
+          "generated_tokens": 64,
+          "at_generation_limit": true,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          }
+        },
+        {
+          "index": 1,
+          "category": "original_test",
+          "expected": "It must provide `__iter__` and `__next__`, with `__next__` raising `StopIteration` when values are exhausted.",
+          "generated_tokens": 64,
+          "at_generation_limit": true,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          }
+        },
+        {
+          "index": 2,
+          "category": "original_test",
+          "expected": "A timeout bounds how long the program waits for a stalled server instead of hanging indefinitely.",
+          "generated_tokens": 64,
+          "at_generation_limit": true,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          }
+        },
+        {
+          "index": 3,
+          "category": "original_test",
+          "expected": "Record prompt and output token counts, elapsed time, tokens per second, model settings, and the hardware used.",
+          "generated_tokens": 64,
+          "at_generation_limit": true,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          }
+        },
+        {
+          "index": 4,
+          "category": "original_test",
+          "expected": "A multimodal system can process or produce more than one data type, such as text together with images or audio.",
+          "generated_tokens": 64,
+          "at_generation_limit": true,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          }
+        },
+        {
+          "index": 5,
+          "category": "original_test",
+          "expected": "It limits how many tokens the model can consider in one input sequence, including any prompt and supplied history.",
+          "generated_tokens": 64,
+          "at_generation_limit": true,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          }
+        },
+        {
+          "index": 6,
+          "category": "original_test",
+          "expected": "It is the maximum sequence length the model can process in one forward context.",
+          "generated_tokens": 64,
+          "at_generation_limit": true,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          }
+        },
+        {
+          "index": 7,
+          "category": "original_test",
+          "expected": "Raise a specific exception such as `ValueError` and include a message that explains which value was invalid.",
+          "generated_tokens": 64,
+          "at_generation_limit": true,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          }
+        },
+        {
+          "index": 8,
+          "category": "original_test",
+          "expected": "It is a parameter that callers must provide by name, which can make calls clearer and prevent positional mix-ups.",
+          "generated_tokens": 64,
+          "at_generation_limit": true,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          }
+        },
+        {
+          "index": 9,
+          "category": "original_test",
+          "expected": "A fixed seed makes randomized operations reproducible, although software versions and hardware can still affect exact results.",
+          "generated_tokens": 64,
+          "at_generation_limit": true,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          }
+        },
+        {
+          "index": 10,
+          "category": "arithmetic_regression",
+          "expected": "223",
+          "generated_tokens": 14,
+          "at_generation_limit": false,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          },
+          "arithmetic_numerically_correct": false,
+          "arithmetic_format_compliant": false
+        },
+        {
+          "index": 11,
+          "category": "arithmetic_regression",
+          "expected": "5",
+          "generated_tokens": 64,
+          "at_generation_limit": true,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          },
+          "arithmetic_numerically_correct": true,
+          "arithmetic_format_compliant": false
+        },
+        {
+          "index": 12,
+          "category": "conversation_regression",
+          "expected": "223",
+          "generated_tokens": 13,
+          "at_generation_limit": false,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          },
+          "arithmetic_numerically_correct": true,
+          "arithmetic_format_compliant": false
+        },
+        {
+          "index": 13,
+          "category": "greeting_regression",
+          "expected": "Hello! How can I help you today?",
+          "generated_tokens": 58,
+          "at_generation_limit": false,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          }
+        },
+        {
+          "index": 14,
+          "category": "instruction_following",
+          "expected": "The result is apple, pear, plum.",
+          "generated_tokens": 10,
+          "at_generation_limit": false,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          }
+        },
+        {
+          "index": 15,
+          "category": "python_cs",
+          "expected": "Decorators can obscure call behavior, so preserve metadata and document important effects.",
+          "generated_tokens": 53,
+          "at_generation_limit": false,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          }
+        },
+        {
+          "index": 16,
+          "category": "ai_ml",
+          "expected": "Nearby vectors are not guaranteed to express a human-interpretable relationship.",
+          "generated_tokens": 62,
+          "at_generation_limit": false,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          }
+        },
+        {
+          "index": 17,
+          "category": "arithmetic",
+          "expected": "25.6",
+          "generated_tokens": 64,
+          "at_generation_limit": true,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          },
+          "arithmetic_numerically_correct": true,
+          "arithmetic_format_compliant": false
+        },
+        {
+          "index": 18,
+          "category": "conversation_context",
+          "expected": "Quantization represents model values with fewer bits than the original representation.",
+          "generated_tokens": 21,
+          "at_generation_limit": false,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          }
+        },
+        {
+          "index": 19,
+          "category": "reasoning",
+          "expected": "We cannot establish causation from correlation alone.",
+          "generated_tokens": 64,
+          "at_generation_limit": true,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          }
+        }
+      ]
+    },
+    "twenty_step_lora": {
+      "validation_loss": 4.023696947097778,
+      "validation_perplexity": 55.90741098297771,
+      "objective_metrics": {
+        "exact_reference_matches": 0,
+        "exact_reference_count": 20,
+        "exact_reference_accuracy": 0.0,
+        "arithmetic_numerically_correct": 3,
+        "arithmetic_format_compliant": 0,
+        "arithmetic_count": 4,
+        "arithmetic_numerical_accuracy": 0.75,
+        "arithmetic_format_compliance": 0.0
+      },
+      "generation_limit": 64,
+      "responses_at_generation_limit": 11,
+      "response_count": 20,
+      "generation_limit_indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        17
+      ],
+      "historical_truncation_note": "The saved report did not record EOS/stop reasons. A response at the token cap is a possible truncation; inspect its saved text before counting it as definitely truncated.",
+      "responses": [
+        {
+          "index": 0,
+          "category": "original_test",
+          "expected": "It prevents each position in a decoder from attending to later tokens that it should predict rather than observe.",
+          "generated_tokens": 51,
+          "at_generation_limit": false,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          }
+        },
+        {
+          "index": 1,
+          "category": "original_test",
+          "expected": "It must provide `__iter__` and `__next__`, with `__next__` raising `StopIteration` when values are exhausted.",
+          "generated_tokens": 64,
+          "at_generation_limit": true,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          }
+        },
+        {
+          "index": 2,
+          "category": "original_test",
+          "expected": "A timeout bounds how long the program waits for a stalled server instead of hanging indefinitely.",
+          "generated_tokens": 64,
+          "at_generation_limit": true,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          }
+        },
+        {
+          "index": 3,
+          "category": "original_test",
+          "expected": "Record prompt and output token counts, elapsed time, tokens per second, model settings, and the hardware used.",
+          "generated_tokens": 64,
+          "at_generation_limit": true,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          }
+        },
+        {
+          "index": 4,
+          "category": "original_test",
+          "expected": "A multimodal system can process or produce more than one data type, such as text together with images or audio.",
+          "generated_tokens": 64,
+          "at_generation_limit": true,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          }
+        },
+        {
+          "index": 5,
+          "category": "original_test",
+          "expected": "It limits how many tokens the model can consider in one input sequence, including any prompt and supplied history.",
+          "generated_tokens": 64,
+          "at_generation_limit": true,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          }
+        },
+        {
+          "index": 6,
+          "category": "original_test",
+          "expected": "It is the maximum sequence length the model can process in one forward context.",
+          "generated_tokens": 64,
+          "at_generation_limit": true,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          }
+        },
+        {
+          "index": 7,
+          "category": "original_test",
+          "expected": "Raise a specific exception such as `ValueError` and include a message that explains which value was invalid.",
+          "generated_tokens": 64,
+          "at_generation_limit": true,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          }
+        },
+        {
+          "index": 8,
+          "category": "original_test",
+          "expected": "It is a parameter that callers must provide by name, which can make calls clearer and prevent positional mix-ups.",
+          "generated_tokens": 64,
+          "at_generation_limit": true,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          }
+        },
+        {
+          "index": 9,
+          "category": "original_test",
+          "expected": "A fixed seed makes randomized operations reproducible, although software versions and hardware can still affect exact results.",
+          "generated_tokens": 64,
+          "at_generation_limit": true,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          }
+        },
+        {
+          "index": 10,
+          "category": "arithmetic_regression",
+          "expected": "223",
+          "generated_tokens": 13,
+          "at_generation_limit": false,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          },
+          "arithmetic_numerically_correct": false,
+          "arithmetic_format_compliant": false
+        },
+        {
+          "index": 11,
+          "category": "arithmetic_regression",
+          "expected": "5",
+          "generated_tokens": 64,
+          "at_generation_limit": true,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          },
+          "arithmetic_numerically_correct": true,
+          "arithmetic_format_compliant": false
+        },
+        {
+          "index": 12,
+          "category": "conversation_regression",
+          "expected": "223",
+          "generated_tokens": 13,
+          "at_generation_limit": false,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          },
+          "arithmetic_numerically_correct": true,
+          "arithmetic_format_compliant": false
+        },
+        {
+          "index": 13,
+          "category": "greeting_regression",
+          "expected": "Hello! How can I help you today?",
+          "generated_tokens": 19,
+          "at_generation_limit": false,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          }
+        },
+        {
+          "index": 14,
+          "category": "instruction_following",
+          "expected": "The result is apple, pear, plum.",
+          "generated_tokens": 10,
+          "at_generation_limit": false,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          }
+        },
+        {
+          "index": 15,
+          "category": "python_cs",
+          "expected": "Decorators can obscure call behavior, so preserve metadata and document important effects.",
+          "generated_tokens": 32,
+          "at_generation_limit": false,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          }
+        },
+        {
+          "index": 16,
+          "category": "ai_ml",
+          "expected": "Nearby vectors are not guaranteed to express a human-interpretable relationship.",
+          "generated_tokens": 51,
+          "at_generation_limit": false,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          }
+        },
+        {
+          "index": 17,
+          "category": "arithmetic",
+          "expected": "25.6",
+          "generated_tokens": 64,
+          "at_generation_limit": true,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          },
+          "arithmetic_numerically_correct": true,
+          "arithmetic_format_compliant": false
+        },
+        {
+          "index": 18,
+          "category": "conversation_context",
+          "expected": "Quantization represents model values with fewer bits than the original representation.",
+          "generated_tokens": 21,
+          "at_generation_limit": false,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          }
+        },
+        {
+          "index": 19,
+          "category": "reasoning",
+          "expected": "We cannot establish causation from correlation alone.",
+          "generated_tokens": 40,
+          "at_generation_limit": false,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          }
+        }
+      ]
+    }
+  }
+}

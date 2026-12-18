@@ -1,0 +1,10 @@
+{"instruction": "Why clip a neural network's gradients?", "input": "", "output": "Gradient clipping limits unusually large gradient magnitudes that could otherwise cause unstable parameter updates."}
+{"instruction": "What effect does temperature have on token selection?", "input": "", "output": "Lower temperature concentrates probability on higher-scoring tokens; higher temperature makes less likely choices more probable."}
+{"instruction": "Why can local inference help with sensitive prompts?", "input": "", "output": "A model running on a local machine can avoid sending prompt content to a remote inference service, though local storage and access still need protection."}
+{"instruction": "What information do positional embeddings add?", "input": "", "output": "They provide sequence-position information because attention alone does not inherently encode token order."}
+{"instruction": "How does temperature change softmax sampling?", "input": "", "output": "Dividing logits by temperature sharpens distributions below one and flattens them above one."}
+{"instruction": "What is a generator useful for when processing a large file?", "input": "", "output": "A generator yields records one at a time, avoiding the memory cost of keeping the entire file's results in a list."}
+{"instruction": "What does the ReLU activation return?", "input": "", "output": "ReLU returns `max(0, x)`, preserving positive inputs and setting negative inputs to zero."}
+{"instruction": "Why must preprocessing be fitted only on training data?", "input": "", "output": "Fitting transformations on validation or test data exposes information from those partitions to the training workflow."}
+{"instruction": "How can a traceback help debug a Python exception?", "input": "", "output": "Read it from the final error message upward to find the failing line and the call path that led there."}
+{"instruction": "How should missing numeric values be handled?", "input": "", "output": "First examine why values are missing, then choose a documented strategy such as imputation or exclusion that avoids leaking evaluation data."}

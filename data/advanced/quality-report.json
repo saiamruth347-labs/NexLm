@@ -1,0 +1,84 @@
+{
+  "seed": 42,
+  "total_examples": 500,
+  "split_counts": {
+    "train": 400,
+    "validation": 51,
+    "test": 49
+  },
+  "category_distribution": {
+    "train": {
+      "ai_ml": 80,
+      "arithmetic": 80,
+      "conversation_context": 60,
+      "instruction_following": 60,
+      "python_cs": 80,
+      "reasoning": 40
+    },
+    "validation": {
+      "ai_ml": 8,
+      "arithmetic": 10,
+      "conversation_context": 10,
+      "instruction_following": 10,
+      "python_cs": 8,
+      "reasoning": 5
+    },
+    "test": {
+      "ai_ml": 12,
+      "arithmetic": 10,
+      "conversation_context": 5,
+      "instruction_following": 5,
+      "python_cs": 12,
+      "reasoning": 5
+    }
+  },
+  "duplicate_analysis": {
+    "exact_duplicates": 0,
+    "near_duplicate_pairs_at_threshold": 0,
+    "near_duplicate_similarity_threshold": 0.92,
+    "cross_split_near_duplicate_pairs": 0,
+    "method_note": "Arithmetic examples are compared by exact normalized expression; text similarity is used for other examples."
+  },
+  "sequence_analysis": {
+    "minimum_tokens": 38,
+    "mean_tokens": 58.43,
+    "maximum_tokens": 101,
+    "previous_dataset_count": 80,
+    "previous_dataset_mean_tokens": 57.19,
+    "previous_dataset_maximum_tokens": 70,
+    "examples_over_128_tokens": 0,
+    "sequence_length_selected": 128,
+    "truncated_prompt_count": 0,
+    "truncated_assistant_targets": 0,
+    "all_assistant_targets_fit": true,
+    "by_split": {
+      "train": {
+        "count": 400,
+        "minimum_tokens": 38,
+        "mean_tokens": 58.46,
+        "maximum_tokens": 101
+      },
+      "validation": {
+        "count": 51,
+        "minimum_tokens": 44,
+        "mean_tokens": 59.92,
+        "maximum_tokens": 97
+      },
+      "test": {
+        "count": 49,
+        "minimum_tokens": 44,
+        "mean_tokens": 56.59,
+        "maximum_tokens": 83
+      }
+    }
+  },
+  "mathematical_verification": {
+    "checked_arithmetic_examples": 100,
+    "passed": true,
+    "failures": []
+  },
+  "invalid_example_count": 0,
+  "split_strategy": "Concept/task groups stay in a single split; arithmetic examples are individually shuffled with a fixed seed.",
+  "system_prompt": "You are a helpful AI tutor. Explain concepts clearly.",
+  "sequence_length_for_training": 128
+}

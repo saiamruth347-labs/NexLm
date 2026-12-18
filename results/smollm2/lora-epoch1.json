@@ -1,0 +1,10 @@
+{
+  "status": "skipped_insufficient_memory",
+  "reason": "Requires 5.0 GB available RAM before training; measured 1.47 GB.",
+  "resources_before": {
+    "available_ram_gb": 1.4714431762695312,
+    "process_rss_gb": 0.31317901611328125,
+    "minimum_required_gb": 5.0,
+    "eligible": false
+  }
+}

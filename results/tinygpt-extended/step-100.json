@@ -1,0 +1,53 @@
+{
+  "model": "TinyGPT",
+  "parameters": 107904,
+  "vocabulary_size": 45,
+  "completed_steps": 100,
+  "training_loss": 2.9882025718688965,
+  "validation_loss": 2.9022886753082275,
+  "perplexity": 18.215787721933197,
+  "elapsed_seconds": 6.034742899995763,
+  "segment_elapsed_seconds": 6.034742899995763,
+  "training_started_from_step": 0,
+  "checkpoint": "checkpoints\\tinygpt-extended\\step-100.pt",
+  "training_loss_graph": "results\\tinygpt-extended\\step-100\\training_loss.png",
+  "validation_loss_graph": "results\\tinygpt-extended\\step-100\\validation_loss.png",
+  "samples": [
+    {
+      "prompt": "Learning about language models begins",
+      "text": "Learning about language models begins e   ot ene  ss n  hmdln  ttlce a o d arr eared ",
+      "generated_tokens": 48,
+      "elapsed_seconds": 0.1742495000071358,
+      "tokens_per_second": 275.4670744996934,
+      "temperature": 0.8,
+      "top_k": 20,
+      "seed": 1234
+    },
+    {
+      "prompt": "A neural network learns by",
+      "text": "A neural network learns by e   at ene  ss n  hmdln  ttlce a o d arr eared ",
+      "generated_tokens": 48,
+      "elapsed_seconds": 0.11826320001273416,
+      "tokens_per_second": 405.87435478518705,
+      "temperature": 0.8,
+      "top_k": 20,
+      "seed": 1234
+    }
+  ],
+  "system_cpu_avg_percent": 68.98333333333333,
+  "system_cpu_peak_percent": 92.1,
+  "process_peak_rss_mb": 316.7890625,
+  "system_available_ram_min_mb": 2576.59765625,
+  "segment_resource_usage": {
+    "system_cpu_avg_percent": 68.98333333333333,
+    "system_cpu_peak_percent": 92.1,
+    "process_peak_rss_mb": 316.7890625,
+    "system_available_ram_min_mb": 2576.59765625
+  },
+  "cumulative_resource_usage": {
+    "system_cpu_avg_percent": 68.98333333333333,
+    "system_cpu_peak_percent": 92.1,
+    "process_peak_rss_mb": 316.7890625,
+    "system_available_ram_min_mb": 2576.59765625
+  }
+}

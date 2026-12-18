@@ -1,0 +1,43 @@
+{
+  "status": "prepared_not_started",
+  "model_id": "HuggingFaceTB/SmolLM2-135M-Instruct",
+  "dataset": "data\\advanced\\train.jsonl",
+  "dataset_sha256": "1a70e77220babfc62801c2813526e573938bc931a8f0fadc48ab660c01ac6909",
+  "training_examples": 400,
+  "validation_examples": 51,
+  "method": "LoRA",
+  "device": "CPU",
+  "precision": "FP32",
+  "cpu_threads": 4,
+  "lora": {
+    "rank": 8,
+    "alpha": 16,
+    "dropout": 0.05,
+    "target_modules": [
+      "q_proj",
+      "v_proj"
+    ]
+  },
+  "batch_size": 1,
+  "gradient_accumulation_steps": 4,
+  "learning_rate": 0.0002,
+  "max_sequence_length": 128,
+  "epochs": 3,
+  "optimizer_steps_per_epoch": 100,
+  "total_optimizer_steps": 300,
+  "random_seed": 42,
+  "warmup_steps": 10,
+  "checkpoint_interval_steps": 10,
+  "checkpoint_directory": "checkpoints\\smollm2-advanced",
+  "best_adapter_directory": "adapters\\SmolLM2-135M-Instruct-lora-r8-advanced",
+  "required_available_ram_gb": 5.0,
+  "critical_available_ram_gb": 1.0,
+  "measured_smoke_seconds_per_optimizer_step": 3.2206256600000187,
+  "estimated_training_seconds": 987.1,
+  "estimated_training_minutes": 16.5,
+  "historical_peak_process_ram_gb": 1.1410331726074219,
+  "historical_min_available_system_ram_gb": 6.963420867919922,
+  "current_available_system_ram_gb": 1.5145339965820312,
+  "training_memory_gate_ready": false,
+  "estimate_note": "Uses the measured five-step training time and a conservative sequence-length adjustment. Model loading, validation, checkpoint I/O, and machine load add time; this is not a measured result."
+}

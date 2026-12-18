@@ -1,0 +1,143 @@
+{
+  "model_id": "HuggingFaceTB/SmolLM2-135M-Instruct",
+  "device": "cpu",
+  "precision": "float32",
+  "generation": {
+    "max_length": 128,
+    "max_new_tokens": 64,
+    "do_sample": false
+  },
+  "model_load_seconds": 5.13746070000343,
+  "parameter_count": 134515008,
+  "q_proj_present": true,
+  "v_proj_present": true,
+  "target_module_paths": [
+    "model.layers.0.self_attn.q_proj",
+    "model.layers.0.self_attn.v_proj",
+    "model.layers.1.self_attn.q_proj",
+    "model.layers.1.self_attn.v_proj",
+    "model.layers.2.self_attn.q_proj",
+    "model.layers.2.self_attn.v_proj",
+    "model.layers.3.self_attn.q_proj",
+    "model.layers.3.self_attn.v_proj"
+  ],
+  "validation_loss": 4.325177121162414,
+  "resources_before": {
+    "available_ram_gb": 2.6707420349121094,
+    "process_rss_gb": 0.222381591796875
+  },
+  "resource_usage": {
+    "system_cpu_avg_percent": 83.0411214953271,
+    "system_cpu_peak_percent": 100.0,
+    "process_peak_rss_gb": 0.9440956115722656,
+    "system_available_ram_min_gb": 1.8913917541503906
+  },
+  "test_results": [
+    {
+      "index": 0,
+      "instruction": "What does a causal attention mask prevent?",
+      "input": "",
+      "expected": "It prevents each position in a decoder from attending to later tokens that it should predict rather than observe.",
+      "response": "A causal attention mask is a type of artificial intelligence (AI) that helps to prevent false or misleading conclusions by identifying and ignoring potential biases in the data or information being analyzed. By doing so, it can help to:\n\n1. **Reduce the influence of confirmation bias**: The mask can help to identify and ignore information",
+      "generated_tokens": 64,
+      "elapsed_seconds": 4.702937400012161,
+      "tokens_per_second": 13.608516243451277
+    },
+    {
+      "index": 1,
+      "instruction": "What must an object implement to act as an iterator?",
+      "input": "",
+      "expected": "It must provide `__iter__` and `__next__`, with `__next__` raising `StopIteration` when values are exhausted.",
+      "response": "To act as an iterator in Python, you need to implement the `__iter__` method. Here's a basic example:\n\n```python\nclass MyIterator:\n    def __init__(self, value):\n        self.value = value\n\n    def __iter__(self):\n        return self\n\n    def __",
+      "generated_tokens": 64,
+      "elapsed_seconds": 4.428548099996988,
+      "tokens_per_second": 14.451689031003983
+    },
+    {
+      "index": 2,
+      "instruction": "Why should an HTTP request specify a timeout?",
+      "input": "",
+      "expected": "A timeout bounds how long the program waits for a stalled server instead of hanging indefinitely.",
+      "response": "An HTTP request specifies a timeout to ensure that the server receives the requested data within a reasonable time frame. This is done to prevent the server from waiting indefinitely for the request to complete.\n\nHere are some reasons why specifying a timeout is important:\n\n1. **Resource availability**: If the server is not responding within",
+      "generated_tokens": 64,
+      "elapsed_seconds": 4.057005199996638,
+      "tokens_per_second": 15.775183132635135
+    },
+    {
+      "index": 3,
+      "instruction": "Which measurements help compare two inference runs?",
+      "input": "",
+      "expected": "Record prompt and output token counts, elapsed time, tokens per second, model settings, and the hardware used.",
+      "response": "When comparing two inference runs, the most common measurements used are:\n\n1. **Mean**: The mean of the two runs is calculated by summing the values and dividing by the number of runs. This gives an idea of the central tendency of the data.\n\n2. **Median**: The median is the middle",
+      "generated_tokens": 64,
+      "elapsed_seconds": 4.141018399997847,
+      "tokens_per_second": 15.455135384096161
+    },
+    {
+      "index": 4,
+      "instruction": "What does multimodal AI mean?",
+      "input": "",
+      "expected": "A multimodal system can process or produce more than one data type, such as text together with images or audio.",
+      "response": "Multimodal AI refers to a type of AI that can process and analyze data from multiple sources, such as images, videos, text, and audio, to gain a more comprehensive understanding of the data. This type of AI is often used in applications that require a wide range of data, such as image recognition, natural",
+      "generated_tokens": 64,
+      "elapsed_seconds": 4.351944899986847,
+      "tokens_per_second": 14.70606854424867
+    },
+    {
+      "index": 5,
+      "instruction": "What does a context limit constrain in a language model?",
+      "input": "",
+      "expected": "It limits how many tokens the model can consider in one input sequence, including any prompt and supplied history.",
+      "response": "In a language model, a context limit is a constraint that restricts the amount of information that can be provided to the model. It is a limitation that prevents the model from providing too much information or information that is too broad or too narrow.\n\nIn other words, a context limit is a constraint that limits the amount",
+      "generated_tokens": 64,
+      "elapsed_seconds": 5.308918199996697,
+      "tokens_per_second": 12.055186685686703
+    },
+    {
+      "index": 6,
+      "instruction": "What is a context window in a Transformer?",
+      "input": "",
+      "expected": "It is the maximum sequence length the model can process in one forward context.",
+      "response": "In a Transformer, a context window is a region of the input sequence that is considered a candidate for the next word. It is a region of the input sequence that is not the most likely candidate for the next word, but is considered a candidate for the next word.\n\nIn other words, a context window",
+      "generated_tokens": 64,
+      "elapsed_seconds": 4.27699610000127,
+      "tokens_per_second": 14.96377328938434
+    },
+    {
+      "index": 7,
+      "instruction": "How should a Python function handle an invalid input value?",
+      "input": "",
+      "expected": "Raise a specific exception such as `ValueError` and include a message that explains which value was invalid.",
+      "response": "Here's a simple way to handle an invalid input value in Python:\n\n```python\ndef handle_invalid_input(input_value):\n    if not isinstance(input_value, (int, float, str)):\n        raise ValueError(\"Invalid input value: {}\".format(input_value))\n\n#",
+      "generated_tokens": 64,
+      "elapsed_seconds": 4.132234799995786,
+      "tokens_per_second": 15.487987275085452
+    },
+    {
+      "index": 8,
+      "instruction": "What is a keyword-only function parameter?",
+      "input": "",
+      "expected": "It is a parameter that callers must provide by name, which can make calls clearer and prevent positional mix-ups.",
+      "response": "A keyword-only function parameter is a function parameter that is passed by value, meaning that the function is not modified by the caller. This means that the function's name is used as the keyword, and the function's parameters are passed by reference, meaning that the function's parameters are modified by the caller.",
+      "generated_tokens": 64,
+      "elapsed_seconds": 4.254168800005573,
+      "tokens_per_second": 15.044066892671527
+    },
+    {
+      "index": 9,
+      "instruction": "How does a random seed help a data analysis?",
+      "input": "",
+      "expected": "A fixed seed makes randomized operations reproducible, although software versions and hardware can still affect exact results.",
+      "response": "A random seed is a crucial component in data analysis as it helps ensure that the same dataset is generated each time the same statistical model or algorithm is applied. By using a random seed, you can reproduce the same results and avoid any potential biases introduced by the initial data.\n\nIn essence, a random seed helps in",
+      "generated_tokens": 64,
+      "elapsed_seconds": 4.55934450001223,
+      "tokens_per_second": 14.037105553183867
+    }
+  ],
+  "status": "completed",
+  "validation_perplexity": 75.57889829658983,
+  "test_generated_tokens": 640,
+  "test_generation_elapsed_seconds": 44.213116400002036,
+  "test_tokens_per_second": 14.475342434806755,
+  "mean_per_example_tokens_per_second": 14.55847120314471
+}

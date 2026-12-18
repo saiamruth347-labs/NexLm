@@ -1,0 +1,2542 @@
+{
+  "status": "completed",
+  "model_id": "HuggingFaceTB/SmolLM2-135M-Instruct",
+  "device": "cpu",
+  "precision": "float32",
+  "comparison_protocol": {
+    "system_prompt": "You are a helpful AI tutor. Explain concepts clearly.",
+    "chat_template": "same local tokenizer chat template for both models",
+    "generation": {
+      "max_new_tokens": 128,
+      "do_sample": false,
+      "temperature": 0.0
+    },
+    "validation_loss": "Same 51 examples, max sequence length 128, shared supervised chat-template encoder, and unweighted mean of per-example assistant-target causal-LM losses.",
+    "evaluation_order": "base then advanced LoRA; one model loaded at a time"
+  },
+  "datasets": {
+    "test": {
+      "path": "data\\advanced\\test.jsonl",
+      "sha256": "f50af8613cb6fb160024e1e17f7ce28b674b65e91d030420cd9b9434f1fbbd9a",
+      "example_count": 49
+    },
+    "validation": {
+      "path": "data\\advanced\\validation.jsonl",
+      "sha256": "c9ca44b9ea60f969e3c2db3a4272f81492b430740a12ace93fa02a9218f195d6",
+      "example_count": 51,
+      "max_sequence_length": 128,
+      "loss_aggregation": "unweighted mean of per-example losses"
+    },
+    "repetition_and_leakage_audit": {
+      "template_repetition_by_split": {
+        "train": {
+          "example_count": 400,
+          "unique_prompt_templates": 192,
+          "templates_used_more_than_once": 52,
+          "examples_in_repeated_templates": 260,
+          "most_repeated_template_counts": [
+            40,
+            40,
+            40,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ]
+        },
+        "validation": {
+          "example_count": 51,
+          "unique_prompt_templates": 36,
+          "templates_used_more_than_once": 7,
+          "examples_in_repeated_templates": 22,
+          "most_repeated_template_counts": [
+            4,
+            4,
+            4,
+            3,
+            3,
+            2,
+            2,
+            1,
+            1,
+            1
+          ]
+        },
+        "test": {
+          "example_count": 49,
+          "unique_prompt_templates": 30,
+          "templates_used_more_than_once": 6,
+          "examples_in_repeated_templates": 25,
+          "most_repeated_template_counts": [
+            6,
+            6,
+            6,
+            3,
+            2,
+            2,
+            1,
+            1,
+            1,
+            1
+          ]
+        }
+      },
+      "template_signatures_shared_across_splits": 18,
+      "shared_template_examples": [
+        {
+          "template_excerpt": "give one limitation or caution <topic>.",
+          "splits": [
+            "test",
+            "train",
+            "validation"
+          ]
+        },
+        {
+          "template_excerpt": "what practical role can <topic>?",
+          "splits": [
+            "test",
+            "train",
+            "validation"
+          ]
+        },
+        {
+          "template_excerpt": "<topic>.",
+          "splits": [
+            "test",
+            "train",
+            "validation"
+          ]
+        },
+        {
+          "template_excerpt": "work out <number>% of <number> and state only the answer.",
+          "splits": [
+            "train",
+            "validation"
+          ]
+        },
+        {
+          "template_excerpt": "find the value of <number> - <number>. do not add an explanation.",
+          "splits": [
+            "train",
+            "validation"
+          ]
+        },
+        {
+          "template_excerpt": "calculate <number> + <number>; return the result as a number.",
+          "splits": [
+            "train",
+            "validation"
+          ]
+        },
+        {
+          "template_excerpt": "work out <number> / <number> and state only the answer.",
+          "splits": [
+            "test",
+            "train"
+          ]
+        },
+        {
+          "template_excerpt": "work out <number> + <number> and state only the answer.",
+          "splits": [
+            "train",
+            "validation"
+          ]
+        },
+        {
+          "template_excerpt": "evaluate <number>% of <number> and give the exact result.",
+          "splits": [
+            "test",
+            "train",
+            "validation"
+          ]
+        },
+        {
+          "template_excerpt": "evaluate <number> - <number> and give the exact result.",
+          "splits": [
+            "train",
+            "validation"
+          ]
+        },
+        {
+          "template_excerpt": "calculate <number>% of <number>; return the result as a number.",
+          "splits": [
+            "train",
+            "validation"
+          ]
+        },
+        {
+          "template_excerpt": "compute <number> * <number>. reply with only the number.",
+          "splits": [
+            "test",
+            "train"
+          ]
+        },
+        {
+          "template_excerpt": "compute <number> / <number>. reply with only the number.",
+          "splits": [
+            "test",
+            "train",
+            "validation"
+          ]
+        },
+        {
+          "template_excerpt": "work out <number> - <number> and state only the answer.",
+          "splits": [
+            "test",
+            "train"
+          ]
+        },
+        {
+          "template_excerpt": "calculate <number> - <number>; return the result as a number.",
+          "splits": [
+            "test",
+            "train",
+            "validation"
+          ]
+        },
+        {
+          "template_excerpt": "evaluate <number> / <number> and give the exact result.",
+          "splits": [
+            "test",
+            "train"
+          ]
+        },
+        {
+          "template_excerpt": "calculate <number> / <number>; return the result as a number.",
+          "splits": [
+            "test",
+            "train",
+            "validation"
+          ]
+        },
+        {
+          "template_excerpt": "evaluate <number> + <number> and give the exact result.",
+          "splits": [
+            "test",
+            "train"
+          ]
+        }
+      ],
+      "cross_split_prompt_pairs_at_or_above_review_threshold": 43,
+      "exact_cross_split_prompt_overlaps": 0,
+      "cross_split_arithmetic_expression_overlaps": 0,
+      "arithmetic_expression_overlap_examples": [],
+      "cross_split_similar_prompt_examples": [
+        {
+          "left": {
+            "split": "train",
+            "index": 1,
+            "category": "python_cs",
+            "prompt_excerpt": "why might a new engineer need to understand python modules?"
+          },
+          "right": {
+            "split": "validation",
+            "index": 44,
+            "category": "python_cs",
+            "prompt_excerpt": "why might a new engineer need to understand python sets?"
+          },
+          "similarity": 0.9391
+        },
+        {
+          "left": {
+            "split": "train",
+            "index": 55,
+            "category": "python_cs",
+            "prompt_excerpt": "explain python lists in plain language for a beginner."
+          },
+          "right": {
+            "split": "validation",
+            "index": 12,
+            "category": "python_cs",
+            "prompt_excerpt": "explain python sets in plain language for a beginner."
+          },
+          "similarity": 0.972
+        },
+        {
+          "left": {
+            "split": "train",
+            "index": 55,
+            "category": "python_cs",
+            "prompt_excerpt": "explain python lists in plain language for a beginner."
+          },
+          "right": {
+            "split": "validation",
+            "index": 43,
+            "category": "python_cs",
+            "prompt_excerpt": "explain python iterators in plain language for a beginner."
+          },
+          "similarity": 0.9286
+        },
+        {
+          "left": {
+            "split": "train",
+            "index": 60,
+            "category": "python_cs",
+            "prompt_excerpt": "explain python sorting in plain language for a beginner."
+          },
+          "right": {
+            "split": "validation",
+            "index": 12,
+            "category": "python_cs",
+            "prompt_excerpt": "explain python sets in plain language for a beginner."
+          },
+          "similarity": 0.9358
+        },
+        {
+          "left": {
+            "split": "train",
+            "index": 86,
+            "category": "python_cs",
+            "prompt_excerpt": "why might a new engineer need to understand python `zip`?"
+          },
+          "right": {
+            "split": "validation",
+            "index": 44,
+            "category": "python_cs",
+            "prompt_excerpt": "why might a new engineer need to understand python sets?"
+          },
+          "similarity": 0.9204
+        },
+        {
+          "left": {
+            "split": "train",
+            "index": 95,
+            "category": "python_cs",
+            "prompt_excerpt": "what practical role can python modules play in a project?"
+          },
+          "right": {
+            "split": "validation",
+            "index": 34,
+            "category": "python_cs",
+            "prompt_excerpt": "what practical role can python sets play in a project?"
+          },
+          "similarity": 0.9369
+        },
+        {
+          "left": {
+            "split": "train",
+            "index": 96,
+            "category": "python_cs",
+            "prompt_excerpt": "what practical role can python sorting play in a project?"
+          },
+          "right": {
+            "split": "validation",
+            "index": 34,
+            "category": "python_cs",
+            "prompt_excerpt": "what practical role can python sets play in a project?"
+          },
+          "similarity": 0.9369
+        },
+        {
+          "left": {
+            "split": "train",
+            "index": 108,
+            "category": "python_cs",
+            "prompt_excerpt": "give one limitation or caution related to python tuples."
+          },
+          "right": {
+            "split": "validation",
+            "index": 3,
+            "category": "python_cs",
+            "prompt_excerpt": "give one limitation or caution related to python iterators."
+          },
+          "similarity": 0.9217
+        },
+        {
+          "left": {
+            "split": "train",
+            "index": 108,
+            "category": "python_cs",
+            "prompt_excerpt": "give one limitation or caution related to python tuples."
+          },
+          "right": {
+            "split": "validation",
+            "index": 45,
+            "category": "python_cs",
+            "prompt_excerpt": "give one limitation or caution related to python sets."
+          },
+          "similarity": 0.9455
+        },
+        {
+          "left": {
+            "split": "train",
+            "index": 127,
+            "category": "python_cs",
+            "prompt_excerpt": "what practical role can python generators play in a project?"
+          },
+          "right": {
+            "split": "validation",
+            "index": 7,
+            "category": "python_cs",
+            "prompt_excerpt": "what practical role can python iterators play in a project?"
+          },
+          "similarity": 0.958
+        },
+        {
+          "left": {
+            "split": "train",
+            "index": 148,
+            "category": "python_cs",
+            "prompt_excerpt": "why might a new engineer need to understand python sorting?"
+          },
+          "right": {
+            "split": "validation",
+            "index": 44,
+            "category": "python_cs",
+            "prompt_excerpt": "why might a new engineer need to understand python sets?"
+          },
+          "similarity": 0.9391
+        },
+        {
+          "left": {
+            "split": "train",
+            "index": 157,
+            "category": "python_cs",
+            "prompt_excerpt": "give one limitation or caution related to python lists."
+          },
+          "right": {
+            "split": "validation",
+            "index": 3,
+            "category": "python_cs",
+            "prompt_excerpt": "give one limitation or caution related to python iterators."
+          },
+          "similarity": 0.9298
+        },
+        {
+          "left": {
+            "split": "train",
+            "index": 157,
+            "category": "python_cs",
+            "prompt_excerpt": "give one limitation or caution related to python lists."
+          },
+          "right": {
+            "split": "validation",
+            "index": 45,
+            "category": "python_cs",
+            "prompt_excerpt": "give one limitation or caution related to python sets."
+          },
+          "similarity": 0.9725
+        },
+        {
+          "left": {
+            "split": "train",
+            "index": 158,
+            "category": "python_cs",
+            "prompt_excerpt": "why might a new engineer need to understand python lists?"
+          },
+          "right": {
+            "split": "validation",
+            "index": 16,
+            "category": "python_cs",
+            "prompt_excerpt": "why might a new engineer need to understand python iterators?"
+          },
+          "similarity": 0.9322
+        },
+        {
+          "left": {
+            "split": "train",
+            "index": 158,
+            "category": "python_cs",
+            "prompt_excerpt": "why might a new engineer need to understand python lists?"
+          },
+          "right": {
+            "split": "validation",
+            "index": 44,
+            "category": "python_cs",
+            "prompt_excerpt": "why might a new engineer need to understand python sets?"
+          },
+          "similarity": 0.9735
+        },
+        {
+          "left": {
+            "split": "train",
+            "index": 186,
+            "category": "python_cs",
+            "prompt_excerpt": "give one limitation or caution related to python generators."
+          },
+          "right": {
+            "split": "validation",
+            "index": 3,
+            "category": "python_cs",
+            "prompt_excerpt": "give one limitation or caution related to python iterators."
+          },
+          "similarity": 0.958
+        },
+        {
+          "left": {
+            "split": "train",
+            "index": 220,
+            "category": "python_cs",
+            "prompt_excerpt": "what practical role can python lists play in a project?"
+          },
+          "right": {
+            "split": "validation",
+            "index": 7,
+            "category": "python_cs",
+            "prompt_excerpt": "what practical role can python iterators play in a project?"
+          },
+          "similarity": 0.9298
+        },
+        {
+          "left": {
+            "split": "train",
+            "index": 220,
+            "category": "python_cs",
+            "prompt_excerpt": "what practical role can python lists play in a project?"
+          },
+          "right": {
+            "split": "validation",
+            "index": 34,
+            "category": "python_cs",
+            "prompt_excerpt": "what practical role can python sets play in a project?"
+          },
+          "similarity": 0.9725
+        },
+        {
+          "left": {
+            "split": "train",
+            "index": 228,
+            "category": "python_cs",
+            "prompt_excerpt": "explain python modules in plain language for a beginner."
+          },
+          "right": {
+            "split": "validation",
+            "index": 12,
+            "category": "python_cs",
+            "prompt_excerpt": "explain python sets in plain language for a beginner."
+          },
+          "similarity": 0.9358
+        },
+        {
+          "left": {
+            "split": "train",
+            "index": 242,
+            "category": "python_cs",
+            "prompt_excerpt": "give one limitation or caution related to python modules."
+          },
+          "right": {
+            "split": "validation",
+            "index": 45,
+            "category": "python_cs",
+            "prompt_excerpt": "give one limitation or caution related to python sets."
+          },
+          "similarity": 0.9369
+        }
+      ],
+      "similarity_review_threshold": 0.92,
+      "interpretation": "Repeated templates are reported separately from semantic leakage. Exact and high lexical-similarity prompt pairs are flags for human review, not proof of semantic equivalence; paraphrases can be missed. Arithmetic examples are checked by normalized expression instead of comparing their repeated instruction templates."
+    }
+  },
+  "model_only_results": {
+    "base": {
+      "model": "base",
+      "adapter_dir": null,
+      "model_load_seconds": 1.0724235999950906,
+      "validation_loss": 3.4941019941778744,
+      "validation_perplexity": 32.92071168440035,
+      "objective_metrics": {
+        "exact_reference_matches": 0,
+        "exact_reference_count": 49,
+        "exact_reference_accuracy": 0.0,
+        "arithmetic_numerically_correct": 3,
+        "arithmetic_numeric_only_responses": 0,
+        "arithmetic_format_compliant": 0,
+        "arithmetic_count": 10,
+        "arithmetic_numerical_accuracy": 0.3,
+        "arithmetic_numeric_only_rate": 0.0,
+        "arithmetic_format_compliance": 0.0
+      },
+      "semantic_review": {
+        "status": "not automatically assessed",
+        "reason": "Exact wording and numeric checks do not establish semantic correctness; review each response against its prompt.",
+        "responses_pending_review": 49
+      },
+      "resources_before": {
+        "available_ram_gb": 6.298984527587891,
+        "process_rss_gb": 0.3142852783203125
+      },
+      "resources_after_load": {
+        "available_ram_gb": 5.754241943359375,
+        "process_rss_gb": 0.8556365966796875
+      },
+      "resource_usage": {
+        "system_cpu_avg_percent": 61.30477326968974,
+        "system_cpu_peak_percent": 91.2,
+        "process_peak_rss_gb": 0.9219017028808594,
+        "system_available_ram_min_gb": 5.676414489746094
+      },
+      "responses": [
+        {
+          "index": 0,
+          "category": "instruction_following",
+          "expected": "The result is apple, pear, plum.",
+          "response": "Pears are the best fruits to eat.",
+          "generated_tokens": 10,
+          "finish_reason": "eos",
+          "generation_truncated": false,
+          "elapsed_seconds": 0.5725604999897769,
+          "tokens_per_second": 17.46540321970962,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          },
+          "semantic_correctness": "requires human review"
+        },
+        {
+          "index": 1,
+          "category": "python_cs",
+          "expected": "Decorators can obscure call behavior, so preserve metadata and document important effects.",
+          "response": "One limitation of Python decorators is that they can be limited to a single function or method. If you need to apply decorators to multiple functions or methods, you may need to use a decorator pattern or a decorator-based approach.",
+          "generated_tokens": 48,
+          "finish_reason": "eos",
+          "generation_truncated": false,
+          "elapsed_seconds": 2.190061000001151,
+          "tokens_per_second": 21.91719774014275,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          },
+          "semantic_correctness": "requires human review"
+        },
+        {
+          "index": 2,
+          "category": "python_cs",
+          "expected": "An environment does not automatically make dependency versions reproducible; record them.",
+          "response": "One limitation of Python virtual environments is that they can limit the number of packages that can be installed at once. If you try to install multiple packages at once, you may experience issues with the virtual environment's dependencies. For example, if you have multiple Python versions installed, you may need to install each version separately to avoid conflicts.",
+          "generated_tokens": 67,
+          "finish_reason": "eos",
+          "generation_truncated": false,
+          "elapsed_seconds": 3.245253799992497,
+          "tokens_per_second": 20.64553471908881,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          },
+          "semantic_correctness": "requires human review"
+        },
+        {
+          "index": 3,
+          "category": "ai_ml",
+          "expected": "Nearby vectors are not guaranteed to express a human-interpretable relationship.",
+          "response": "One limitation of embedding is that it can lead to a lack of clarity and precision in the output. For example, if the input data is too large or complex, the output may not be able to represent it accurately, leading to incorrect or misleading results. This can be particularly problematic when dealing with large datasets or complex models.",
+          "generated_tokens": 66,
+          "finish_reason": "eos",
+          "generation_truncated": false,
+          "elapsed_seconds": 3.067267099992023,
+          "tokens_per_second": 21.517526139204392,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          },
+          "semantic_correctness": "requires human review"
+        },
+        {
+          "index": 4,
+          "category": "ai_ml",
+          "expected": "LoRA adapts selected model layers with trainable low-rank matrices while freezing the original weights.",
+          "response": "LoRa stands for Low-Rate Multiple Access. It's a wireless technology that allows devices to share data over short distances, making it a popular choice for IoT (Internet of Things) devices.\n\nImagine you have a smartwatch that can send messages to your phone, but it can only send messages to your phone. LoRa is like a smartwatch that can send messages to your phone, but it can also send messages to other devices, like your phone, without the need for a physical connection.\n\nLoRa works by using radio waves to transmit data over short distances. It's like a wireless phone that can talk to",
+          "generated_tokens": 128,
+          "finish_reason": "max_new_tokens",
+          "generation_truncated": true,
+          "elapsed_seconds": 5.433368800004246,
+          "tokens_per_second": 23.55812843035797,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          },
+          "semantic_correctness": "requires human review"
+        },
+        {
+          "index": 5,
+          "category": "arithmetic",
+          "expected": "25.6",
+          "response": "To evaluate 10% of 256, we need to find 10% of 256 and then divide it by 100.\n\n10% of 256 is 0.10 * 256 = 25.6.\n\nNow, we divide 25.6 by 100 to get the exact result:\n\n25.6 / 100 = 0.256\n\nSo, 10% of 256 is 0.256.",
+          "generated_tokens": 123,
+          "finish_reason": "eos",
+          "generation_truncated": false,
+          "elapsed_seconds": 5.337434900007793,
+          "tokens_per_second": 23.04477755781535,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          },
+          "arithmetic_numerically_correct": true,
+          "arithmetic_numeric_only_format": false,
+          "arithmetic_format_compliant": false,
+          "semantic_correctness": "requires human review"
+        },
+        {
+          "index": 6,
+          "category": "instruction_following",
+          "expected": "{\"answer\": \"apple, pear, plum\"}",
+          "response": "Here is the JSON data in ascending order:\n\n```json\n{\n  \"answer\": \"apple\"\n}\n```\n\nSo the correct JSON data is:\n\n```json\n{\n  \"answer\": \"apple\"\n}\n```",
+          "generated_tokens": 53,
+          "finish_reason": "eos",
+          "generation_truncated": false,
+          "elapsed_seconds": 2.3410915000131354,
+          "tokens_per_second": 22.63901261428809,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          },
+          "semantic_correctness": "requires human review"
+        },
+        {
+          "index": 7,
+          "category": "ai_ml",
+          "expected": "It supplies numeric features that later model layers can transform using context.",
+          "response": "Embedding is a crucial aspect of project planning and execution. It involves integrating the project's goals, objectives, and deliverables into the project's overall strategy, ensuring that the project stays on track and meets its intended outcomes.\n\nEmbedding can be applied in various ways:\n\n1. **Identifying key performance indicators (KPIs)**: By embedding the project's objectives and deliverables into the project's overall strategy, you can track progress, identify areas for improvement, and make adjustments as needed.\n\n2. **Creating a project roadmap**: Embedding the project's goals and objectives into the project's overall strategy helps ensure that",
+          "generated_tokens": 128,
+          "finish_reason": "max_new_tokens",
+          "generation_truncated": true,
+          "elapsed_seconds": 5.42765940001118,
+          "tokens_per_second": 23.582909421275836,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          },
+          "semantic_correctness": "requires human review"
+        },
+        {
+          "index": 8,
+          "category": "conversation_context",
+          "expected": "Quantization represents model values with fewer bits than the original representation.",
+          "response": "Changing subjects is a technique used in photography where the subject of the photograph is changed to another subject.",
+          "generated_tokens": 21,
+          "finish_reason": "eos",
+          "generation_truncated": false,
+          "elapsed_seconds": 0.9847436999989441,
+          "tokens_per_second": 21.325345874284363,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          },
+          "semantic_correctness": "requires human review"
+        },
+        {
+          "index": 9,
+          "category": "python_cs",
+          "expected": "A virtual environment isolates installed packages for one project.",
+          "response": "Imagine you have a big project you're working on, like building a website or a game. You want to be able to run your project from different versions of your operating system, like Windows, macOS, or Linux. This is where virtual environments come in.\n\nA virtual environment is like a virtual home for your project. It's a container that contains all the files, libraries, and dependencies needed to run your project. When you run your project in a virtual environment, you don't need to worry about the exact version of your operating system or the exact version of your software.\n\nThink of it like a virtual library",
+          "generated_tokens": 128,
+          "finish_reason": "max_new_tokens",
+          "generation_truncated": true,
+          "elapsed_seconds": 5.4821003999968525,
+          "tokens_per_second": 23.34871502901944,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          },
+          "semantic_correctness": "requires human review"
+        },
+        {
+          "index": 10,
+          "category": "conversation_context",
+          "expected": "A hallucination is a plausible-sounding model output that is unsupported or false.",
+          "response": "A hallucination is a mental state where a person experiences vivid, often disturbing, and often disorienting visions or sounds.",
+          "generated_tokens": 26,
+          "finish_reason": "eos",
+          "generation_truncated": false,
+          "elapsed_seconds": 1.247749300004216,
+          "tokens_per_second": 20.837519203506787,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          },
+          "semantic_correctness": "requires human review"
+        },
+        {
+          "index": 11,
+          "category": "python_cs",
+          "expected": "Use `@property` to expose a method through attribute-style access.",
+          "response": "Python decorators are a powerful tool for extending the behavior of a Python function or class. They allow you to modify the behavior of a function or class without modifying the original code. Here's a practical example:\n\nSuppose you have a function `my_decorator` that takes a parameter `x` and returns a new function `my_func`. You want to add a decorator `my_decorator` that takes an argument `y` and returns a new function `my_func` that modifies the original function `my_func` by adding a new argument `z` to the original function.\n\nHere's",
+          "generated_tokens": 128,
+          "finish_reason": "max_new_tokens",
+          "generation_truncated": true,
+          "elapsed_seconds": 5.544972800009418,
+          "tokens_per_second": 23.08397256696779,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          },
+          "semantic_correctness": "requires human review"
+        },
+        {
+          "index": 12,
+          "category": "python_cs",
+          "expected": "A unit test checks a small piece of behavior using controlled inputs and expected results.",
+          "response": "Python unit tests are a way to write tests for individual components of your code. They're like a set of instructions that tell your program how to work together to make sure everything works as expected.\n\nThink of it like a recipe:\n\n- Each component (like a function, class, or module) has a set of steps to follow.\n- The steps are written in a specific language (like Python) and are called tests.\n- The tests are written in a specific format (like a test file) and are called unit tests.\n\nHere's a simple example:\n\n```python\n# Define a",
+          "generated_tokens": 128,
+          "finish_reason": "max_new_tokens",
+          "generation_truncated": true,
+          "elapsed_seconds": 6.550259900002857,
+          "tokens_per_second": 19.54120934956248,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          },
+          "semantic_correctness": "requires human review"
+        },
+        {
+          "index": 13,
+          "category": "ai_ml",
+          "expected": "Fluency and confidence are not reliable evidence that a claim is correct.",
+          "response": "One limitation or caution related to hallucination is that it can be a double-edged sword. On one hand, hallucinations can be a powerful tool for self-discovery, allowing individuals to tap into their subconscious mind and gain insight into their thoughts, emotions, and experiences. However, hallucinations can also be a double-edged sword, as they can also be a source of anxiety, fear, and even madness. This is because hallucinations can be triggered by various stimuli, such as loud noises, bright lights, or even the presence of other people. Furthermore, hallucinations can be a symptom of a deeper issue, such as anxiety disorders, depression,",
+          "generated_tokens": 128,
+          "finish_reason": "max_new_tokens",
+          "generation_truncated": true,
+          "elapsed_seconds": 5.718274500002735,
+          "tokens_per_second": 22.38437486691812,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          },
+          "semantic_correctness": "requires human review"
+        },
+        {
+          "index": 14,
+          "category": "reasoning",
+          "expected": "We cannot establish causation from correlation alone.",
+          "response": "From the fact that the two measurements changed together, we can conclude that the cause of the change is the same. This is because the measurements are measuring the same quantity, and the cause is the same quantity as the effect.\n\nIn other words, the cause is the same as the effect, and the measurements are measuring the same quantity. This is a classic example of a cause-and-effect relationship, where the cause (the same measurement) is the reason for the effect (the same quantity).\n\nSo, the cause of the change is the same as the effect, and the measurements are measuring the same quantity.",
+          "generated_tokens": 128,
+          "finish_reason": "eos",
+          "generation_truncated": false,
+          "elapsed_seconds": 5.943007599998964,
+          "tokens_per_second": 21.537916256412377,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          },
+          "semantic_correctness": "requires human review"
+        },
+        {
+          "index": 15,
+          "category": "reasoning",
+          "expected": "No. One observation does not necessarily invalidate the trend.",
+          "response": "The trend is not necessarily false, but it may be misleading or incomplete. A trend can be a general pattern or a pattern that is not necessarily true.\n\nIn the case of the original data, the trend is that the average height of adults in the United States increases steadily from 5'10\" to 6'1\" over the course of a year. However, this trend is not a direct reflection of a broader trend.\n\nThere are several reasons why the trend may be misleading:\n\n1. **Sampling bias**: The data may not be representative of the entire population, which could lead to an inaccurate",
+          "generated_tokens": 128,
+          "finish_reason": "max_new_tokens",
+          "generation_truncated": true,
+          "elapsed_seconds": 6.082823900011135,
+          "tokens_per_second": 21.042858071193823,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          },
+          "semantic_correctness": "requires human review"
+        },
+        {
+          "index": 16,
+          "category": "ai_ml",
+          "expected": "Understanding embedding helps an engineer make informed design and debugging choices. An embedding is a learned vector that represents a token or another input item.",
+          "response": "A new engineer needs to understand embedding because it is a fundamental concept in computer science that plays a crucial role in the design and implementation of software systems. Embedding refers to the process of embedding a program or a system within another program or system, often referred to as a \"embedded system.\" This concept is essential in software development because it allows developers to create a system that is independent of the original source code, making it easier to modify, extend, and integrate the system with other components.\n\nEmbedding involves several key concepts, including:\n\n* **Embedded system architecture**: The design of a system that is embedded within",
+          "generated_tokens": 128,
+          "finish_reason": "max_new_tokens",
+          "generation_truncated": true,
+          "elapsed_seconds": 6.170898700001999,
+          "tokens_per_second": 20.742521668676645,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          },
+          "semantic_correctness": "requires human review"
+        },
+        {
+          "index": 17,
+          "category": "instruction_following",
+          "expected": "apple, pear, plum",
+          "response": "Pears are in alphabetical order.",
+          "generated_tokens": 8,
+          "finish_reason": "eos",
+          "generation_truncated": false,
+          "elapsed_seconds": 0.4501196000055643,
+          "tokens_per_second": 17.773054094736388,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          },
+          "semantic_correctness": "requires human review"
+        },
+        {
+          "index": 18,
+          "category": "arithmetic",
+          "expected": "22",
+          "response": "To compute 286 / 13, we can divide 286 by 13. \n\n286 \u00f7 13 = 21.5\n\nSo, 286 divided by 13 equals 21.5.",
+          "generated_tokens": 59,
+          "finish_reason": "eos",
+          "generation_truncated": false,
+          "elapsed_seconds": 2.7727419000002556,
+          "tokens_per_second": 21.278576271377645,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          },
+          "arithmetic_numerically_correct": false,
+          "arithmetic_numeric_only_format": false,
+          "arithmetic_format_compliant": false,
+          "semantic_correctness": "requires human review"
+        },
+        {
+          "index": 19,
+          "category": "ai_ml",
+          "expected": "A hallucination is a plausible-sounding model output that is unsupported or false.",
+          "response": "Hidden thoughts or feelings that you can't see or hear. They're like a secret world inside your mind, where you can't quite put your finger on what's happening. It's like you're having a dream, but it's not real.\n\nThink of it like this: when you're awake, you can see and hear everything around you. But when you're asleep, you can't see or hear anything. That's what hallucination is - it's when you have a dream or a feeling that's not real. It's like you're having a little secret world inside your mind, where you can't quite",
+          "generated_tokens": 128,
+          "finish_reason": "max_new_tokens",
+          "generation_truncated": true,
+          "elapsed_seconds": 5.666198399994755,
+          "tokens_per_second": 22.590102033864273,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          },
+          "semantic_correctness": "requires human review"
+        },
+        {
+          "index": 20,
+          "category": "arithmetic",
+          "expected": "905",
+          "response": "To calculate 1114 - 209, we first need to isolate the variable. We can do this by subtracting 209 from 1114. \n\n1114 - 209 = 1007\n\nNow, we can add 1007 to 1007 to get the result. \n\n1007 + 1007 = 2007\n\nSo, the result is 2007.",
+          "generated_tokens": 108,
+          "finish_reason": "eos",
+          "generation_truncated": false,
+          "elapsed_seconds": 4.925173700001324,
+          "tokens_per_second": 21.92816062507013,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          },
+          "arithmetic_numerically_correct": false,
+          "arithmetic_numeric_only_format": false,
+          "arithmetic_format_compliant": false,
+          "semantic_correctness": "requires human review"
+        },
+        {
+          "index": 21,
+          "category": "python_cs",
+          "expected": "Understanding Python virtual environments helps an engineer make informed design and debugging choices. A virtual environment isolates installed packages for one project.",
+          "response": "A new engineer might need to understand Python virtual environments for several reasons:\n\n1. **Testing and Debugging**: Python is a popular language for testing and debugging. Virtual environments help isolate the Python interpreter from the Python environment, allowing for easier testing and debugging.\n\n2. **Integration with Other Tools**: Python is a popular tool for data analysis and machine learning. Virtual environments help ensure that the Python interpreter is properly integrated with other tools, such as pandas, NumPy, or scikit-learn, to perform complex tasks.\n\n3. **Security**: Python is a popular language for web development. Virtual environments help ensure that the Python",
+          "generated_tokens": 128,
+          "finish_reason": "max_new_tokens",
+          "generation_truncated": true,
+          "elapsed_seconds": 5.74433100000897,
+          "tokens_per_second": 22.282838506311723,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          },
+          "semantic_correctness": "requires human review"
+        },
+        {
+          "index": 22,
+          "category": "conversation_context",
+          "expected": "A system prompt provides high-level instructions that shape how an assistant should respond.",
+          "response": "A photograph is a visual representation of an object or scene. It's created by combining light and color to create a lasting impression.",
+          "generated_tokens": 27,
+          "finish_reason": "eos",
+          "generation_truncated": false,
+          "elapsed_seconds": 1.3293798999948194,
+          "tokens_per_second": 20.31022132958774,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          },
+          "semantic_correctness": "requires human review"
+        },
+        {
+          "index": 23,
+          "category": "arithmetic",
+          "expected": "91",
+          "response": "To compute 7 * 13, we need to follow these steps:\n\n1. Multiply 7 by 13: 7 * 13 = 7 * 14 = 89\n2. Add 7 to 89: 89 + 7 = 96\n\nSo, 7 * 13 equals 96.",
+          "generated_tokens": 82,
+          "finish_reason": "eos",
+          "generation_truncated": false,
+          "elapsed_seconds": 3.585204299990437,
+          "tokens_per_second": 22.871778883066362,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          },
+          "arithmetic_numerically_correct": false,
+          "arithmetic_numeric_only_format": false,
+          "arithmetic_format_compliant": false,
+          "semantic_correctness": "requires human review"
+        },
+        {
+          "index": 24,
+          "category": "conversation_context",
+          "expected": "Data leakage happens when information from held-out evaluation examples influences training or model selection.",
+          "response": "Data leakage occurs when a photographer intentionally or unintentionally alters the subject matter or context of a photograph, often to create a misleading or distorted image.",
+          "generated_tokens": 29,
+          "finish_reason": "eos",
+          "generation_truncated": false,
+          "elapsed_seconds": 1.4276242000050843,
+          "tokens_per_second": 20.313469048715145,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          },
+          "semantic_correctness": "requires human review"
+        },
+        {
+          "index": 25,
+          "category": "conversation_context",
+          "expected": "Inference is using a fixed model to produce outputs rather than updating its parameters.",
+          "response": "Inference is the process of drawing conclusions from evidence or information.",
+          "generated_tokens": 14,
+          "finish_reason": "eos",
+          "generation_truncated": false,
+          "elapsed_seconds": 0.7529477999923984,
+          "tokens_per_second": 18.593586434732053,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          },
+          "semantic_correctness": "requires human review"
+        },
+        {
+          "index": 26,
+          "category": "instruction_following",
+          "expected": "apple, pear, plum",
+          "response": "Pears, apples, plums.",
+          "generated_tokens": 9,
+          "finish_reason": "eos",
+          "generation_truncated": false,
+          "elapsed_seconds": 0.49855369998840615,
+          "tokens_per_second": 18.052217845759234,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          },
+          "semantic_correctness": "requires human review"
+        },
+        {
+          "index": 27,
+          "category": "python_cs",
+          "expected": "A decorator wraps or transforms a function or class when it is defined.",
+          "response": "Python decorators are a powerful feature that allows you to create reusable functions. They're like a decorator that wraps another function, making it reusable and easier to use.\n\nHere's a simple example:\n\n```python\ndef my_decorator(func):\n    def wrapper():\n        print(\"Something is happening before the function is called.\")\n        func()\n        print(\"Something is happening after the function is called.\")\n    return wrapper\n\n@my_decorator\ndef say_hello():\n    print(\"Hello!\")\n\nsay_hello()\n```\n\nIn this example, the `my_decorator` is",
+          "generated_tokens": 128,
+          "finish_reason": "max_new_tokens",
+          "generation_truncated": true,
+          "elapsed_seconds": 5.78575439999986,
+          "tokens_per_second": 22.123303401887075,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          },
+          "semantic_correctness": "requires human review"
+        },
+        {
+          "index": 28,
+          "category": "python_cs",
+          "expected": "Understanding Python decorators helps an engineer make informed design and debugging choices. A decorator wraps or transforms a function or class when it is defined.",
+          "response": "A new engineer might need to understand Python decorators for several reasons:\n\n1. **Code readability**: Decorators help improve code readability by allowing developers to define reusable functions that can be applied to different parts of their code. This makes the code more modular, maintainable, and easier to understand.\n\n2. **Code reuse**: Decorators can be used to reuse code across different projects or modules. This is particularly useful when working with large codebases or when multiple teams need to reuse the same code.\n\n3. **Code reusability**: Decorators can be used to re-use code across different projects or",
+          "generated_tokens": 128,
+          "finish_reason": "max_new_tokens",
+          "generation_truncated": true,
+          "elapsed_seconds": 6.041743300011149,
+          "tokens_per_second": 21.185938171150667,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          },
+          "semantic_correctness": "requires human review"
+        },
+        {
+          "index": 29,
+          "category": "arithmetic",
+          "expected": "16",
+          "response": "To solve this problem, we need to find the greatest common divisor (GCD) of 112 and 7. The GCD is the largest number that divides both 112 and 7 without leaving a remainder.\n\nThe GCD of 112 and 7 is 7.",
+          "generated_tokens": 67,
+          "finish_reason": "eos",
+          "generation_truncated": false,
+          "elapsed_seconds": 2.9677109999902314,
+          "tokens_per_second": 22.576322290216446,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          },
+          "arithmetic_numerically_correct": false,
+          "arithmetic_numeric_only_format": false,
+          "arithmetic_format_compliant": false,
+          "semantic_correctness": "requires human review"
+        },
+        {
+          "index": 30,
+          "category": "arithmetic",
+          "expected": "23",
+          "response": "To evaluate 322 / 14, we need to perform the division operation. \n\n322 \u00f7 14 = 24.\n\nSo, the result of 322 divided by 14 is 24.",
+          "generated_tokens": 55,
+          "finish_reason": "eos",
+          "generation_truncated": false,
+          "elapsed_seconds": 2.37678789999336,
+          "tokens_per_second": 23.14047458763723,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          },
+          "arithmetic_numerically_correct": false,
+          "arithmetic_numeric_only_format": false,
+          "arithmetic_format_compliant": false,
+          "semantic_correctness": "requires human review"
+        },
+        {
+          "index": 31,
+          "category": "reasoning",
+          "expected": "No. The timing alone does not prove causation.",
+          "response": "Yes, the poster is proven to have caused the rise in attendance. The poster was placed in the auditorium, and the attendance increased after it was placed.",
+          "generated_tokens": 33,
+          "finish_reason": "eos",
+          "generation_truncated": false,
+          "elapsed_seconds": 1.4955423000064911,
+          "tokens_per_second": 22.065574474126723,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          },
+          "semantic_correctness": "requires human review"
+        },
+        {
+          "index": 32,
+          "category": "arithmetic",
+          "expected": "20",
+          "response": "To calculate 220 / 11, we can use a simple division method. We start by dividing 220 by 11, which gives us 20.25. Then, we multiply 20.25 by 11, which gives us 220.\n\nSo, the result is 220 / 11, which equals 20.25.",
+          "generated_tokens": 91,
+          "finish_reason": "eos",
+          "generation_truncated": false,
+          "elapsed_seconds": 4.487799100010307,
+          "tokens_per_second": 20.277200019891936,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          },
+          "arithmetic_numerically_correct": false,
+          "arithmetic_numeric_only_format": false,
+          "arithmetic_format_compliant": false,
+          "semantic_correctness": "requires human review"
+        },
+        {
+          "index": 33,
+          "category": "python_cs",
+          "expected": "Use `assert parse('3') == 3` to verify one simple parser case.",
+          "response": "Python unit tests are a crucial component of software development, serving as a set of tests that verify the correctness of individual components or modules. They play a vital role in a project by:\n\n1. **Testing individual components**: Unit tests isolate the individual components of a project, ensuring they work as expected and meet the desired functionality.\n2. **Testing integration**: Unit tests are used to verify that the functionality of multiple components is working together seamlessly.\n3. **Testing dependencies**: Unit tests help identify dependencies between components, ensuring that they are properly linked and working together.\n4. **Testing edge cases**: Unit tests are designed to",
+          "generated_tokens": 128,
+          "finish_reason": "max_new_tokens",
+          "generation_truncated": true,
+          "elapsed_seconds": 6.608123199999682,
+          "tokens_per_second": 19.37009891098976,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          },
+          "semantic_correctness": "requires human review"
+        },
+        {
+          "index": 34,
+          "category": "arithmetic",
+          "expected": "308",
+          "response": "To compute 22 * 14, we need to follow these steps:\n\n1. Multiply 22 by 14: 22 * 14 = 304\n2. Add 14 to the result: 304 + 14 = 308\n\nSo, 22 * 14 equals 308.",
+          "generated_tokens": 84,
+          "finish_reason": "eos",
+          "generation_truncated": false,
+          "elapsed_seconds": 3.894105400002445,
+          "tokens_per_second": 21.571064820163127,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          },
+          "arithmetic_numerically_correct": true,
+          "arithmetic_numeric_only_format": false,
+          "arithmetic_format_compliant": false,
+          "semantic_correctness": "requires human review"
+        },
+        {
+          "index": 35,
+          "category": "arithmetic",
+          "expected": "953",
+          "response": "To evaluate 623 + 330, we need to add the two numbers together. \n\n623 + 330 = 1053\n\nSo, the result of 623 + 330 is 1053.",
+          "generated_tokens": 60,
+          "finish_reason": "eos",
+          "generation_truncated": false,
+          "elapsed_seconds": 2.821238100004848,
+          "tokens_per_second": 21.267258513167285,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          },
+          "arithmetic_numerically_correct": false,
+          "arithmetic_numeric_only_format": false,
+          "arithmetic_format_compliant": false,
+          "semantic_correctness": "requires human review"
+        },
+        {
+          "index": 36,
+          "category": "ai_ml",
+          "expected": "Understanding hallucination helps an engineer make informed design and debugging choices. A hallucination is a plausible-sounding model output that is unsupported or false.",
+          "response": "A new engineer might need to understand hallucination due to the unique challenges and complexities involved in developing and maintaining a functioning brain. One of the primary reasons is that the human brain is a highly adaptable and resilient system, capable of adapting to various stimuli and environments.\n\nHidden in the brain's neural networks are areas responsible for processing sensory information, such as sound, touch, and sight, as well as for processing emotions, memories, and other complex information. These areas are constantly being updated and refined, allowing the brain to adapt to new situations and experiences.\n\nHowever, the brain's ability to process and interpret sensory information can",
+          "generated_tokens": 128,
+          "finish_reason": "max_new_tokens",
+          "generation_truncated": true,
+          "elapsed_seconds": 5.973795099998824,
+          "tokens_per_second": 21.426915027605347,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          },
+          "semantic_correctness": "requires human review"
+        },
+        {
+          "index": 37,
+          "category": "instruction_following",
+          "expected": "- apple, pear, plum",
+          "response": "Pears are in alphabetical order.",
+          "generated_tokens": 8,
+          "finish_reason": "eos",
+          "generation_truncated": false,
+          "elapsed_seconds": 0.43103330000303686,
+          "tokens_per_second": 18.560050928648984,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          },
+          "semantic_correctness": "requires human review"
+        },
+        {
+          "index": 38,
+          "category": "reasoning",
+          "expected": "Yes, it is plausible, but the observation alone does not prove it.",
+          "response": "Rain is indeed a plausible explanation for the increase in umbrella sales on a rainy day. The fact that the shop sold more umbrellas on a rainy day suggests that the shop is likely experiencing a surge in demand for umbrellas due to the weather. This is a common phenomenon, where people tend to buy more items when the weather is favorable.\n\nHowever, it's essential to note that the relationship between rain and umbrella sales is not necessarily causal. Other factors, such as the quality of the umbrellas, the weather conditions, or the overall shopping experience, could also be influencing the sales.\n\nIn this case,",
+          "generated_tokens": 128,
+          "finish_reason": "max_new_tokens",
+          "generation_truncated": true,
+          "elapsed_seconds": 5.886305299995001,
+          "tokens_per_second": 21.745389251235185,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          },
+          "semantic_correctness": "requires human review"
+        },
+        {
+          "index": 39,
+          "category": "ai_ml",
+          "expected": "It reduces the number of trainable parameters and stores a compact adapter.",
+          "response": "LoRa is a low-power radio frequency (LPF) technology that can be used in a variety of applications, including IoT, smart home, and industrial applications. Here are some practical roles that LoRa can play in a project:\n\n1. **IoT**: LoRa can be used in IoT applications such as smart home, industrial control systems, and smart building automation. It can be used to transmit data to devices, such as thermostats, security cameras, and lighting systems, and receive data back to the device.\n\n2. **Smart Home**: LoRa can be used in smart home applications such as smart thermostats,",
+          "generated_tokens": 128,
+          "finish_reason": "max_new_tokens",
+          "generation_truncated": true,
+          "elapsed_seconds": 5.901694900006987,
+          "tokens_per_second": 21.688684720019744,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          },
+          "semantic_correctness": "requires human review"
+        },
+        {
+          "index": 40,
+          "category": "reasoning",
+          "expected": "No. A nearby road closure does not prove the museum is closed.",
+          "response": "No, the map does not necessarily prove the museum itself is closed. The map only shows the location of the road closure, but it does not provide any information about the museum's condition or the condition of the building itself.\n\nThe museum is a public building, and it is not a private entity. It is owned by a private organization, and its condition and maintenance are not directly related to the museum's closure. Therefore, the map does not provide any information about the museum's condition or the condition of the building.\n\nIn fact, the map may be misleading or incomplete, and it may not accurately reflect the condition of",
+          "generated_tokens": 128,
+          "finish_reason": "max_new_tokens",
+          "generation_truncated": true,
+          "elapsed_seconds": 5.5691519000101835,
+          "tokens_per_second": 22.98375090106017,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          },
+          "semantic_correctness": "requires human review"
+        },
+        {
+          "index": 41,
+          "category": "ai_ml",
+          "expected": "Understanding LoRA helps an engineer make informed design and debugging choices. LoRA adapts selected model layers with trainable low-rank matrices while freezing the original weights.",
+          "response": "A new engineer may need to understand LoRa due to the unique requirements and challenges associated with its development. LoRa is a wireless communication standard that enables low-power, low-latency, and low-bandwidth communication between devices. Here are some reasons why a new engineer might need to understand LoRa:\n\n1. **Low-power communication**: LoRa is designed for low-power communication, which means it requires low-power communication protocols, such as LoRa-1000, LoRa-10000, and LoRa-100000. This requires a high degree of",
+          "generated_tokens": 128,
+          "finish_reason": "max_new_tokens",
+          "generation_truncated": true,
+          "elapsed_seconds": 5.519196900000679,
+          "tokens_per_second": 23.191779948996608,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          },
+          "semantic_correctness": "requires human review"
+        },
+        {
+          "index": 42,
+          "category": "ai_ml",
+          "expected": "An embedding is a learned vector that represents a token or another input item.",
+          "response": "In mathematics, a embedding is a way of mapping a vector space over a field, such as the real numbers, onto another vector space. It's a way of transforming a vector space into another space, often by adding or subtracting elements.\n\nThink of it like this: Imagine you have a vector space V over the real numbers, and you want to map it onto another vector space, say, R^n over the real numbers. An embedding is a way of doing this, where you add or subtract elements from the original vector space V to get the new vector space R^n.\n\nFor example, consider the vector",
+          "generated_tokens": 128,
+          "finish_reason": "max_new_tokens",
+          "generation_truncated": true,
+          "elapsed_seconds": 5.501773399999365,
+          "tokens_per_second": 23.265225717950283,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          },
+          "semantic_correctness": "requires human review"
+        },
+        {
+          "index": 43,
+          "category": "python_cs",
+          "expected": "Understanding Python unit tests helps an engineer make informed design and debugging choices. A unit test checks a small piece of behavior using controlled inputs and expected results.",
+          "response": "A new engineer might need to understand Python unit tests for several reasons:\n\n1. **Testing and debugging**: Python is a high-level, interpreted language that can be used for testing and debugging purposes. Unit tests are a crucial part of this process, as they help ensure that the code is working as expected and that the tests are being executed correctly.\n\n2. **Testing frameworks and libraries**: Many popular frameworks and libraries, such as Django, Flask, and NumPy, provide unit testing tools. These tools allow developers to write unit tests for specific functions or classes, which can help identify potential issues and improve the overall quality of the code",
+          "generated_tokens": 128,
+          "finish_reason": "max_new_tokens",
+          "generation_truncated": true,
+          "elapsed_seconds": 5.500832000005175,
+          "tokens_per_second": 23.269207276259223,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          },
+          "semantic_correctness": "requires human review"
+        },
+        {
+          "index": 44,
+          "category": "python_cs",
+          "expected": "Tests that mirror implementation details may pass while user-visible behavior is broken.",
+          "response": "One limitation of Python unit tests is that they are not suitable for complex, high-performance applications where the test results need to be shared across multiple machines. In such cases, other testing frameworks like JUnit, PyUnit, or unittest.mock may be more suitable.",
+          "generated_tokens": 55,
+          "finish_reason": "eos",
+          "generation_truncated": false,
+          "elapsed_seconds": 2.5258143999963067,
+          "tokens_per_second": 21.775154975789363,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          },
+          "semantic_correctness": "requires human review"
+        },
+        {
+          "index": 45,
+          "category": "python_cs",
+          "expected": "Activate the project environment or call its Python executable directly.",
+          "response": "Python virtual environments play a crucial role in a project by providing a centralized location for your project's dependencies and code. Here's how they can help:\n\n1. **Deployment**: Virtual environments allow you to easily deploy your project to different environments, such as a local machine, a virtual machine, or a cloud environment. This enables you to easily switch between environments and manage dependencies.\n\n2. **Version Control**: Virtual environments help you manage version control by allowing you to create and manage multiple versions of your project's code. This is particularly useful for projects with multiple versions of the same codebase.\n\n3. **Testing**: Virtual",
+          "generated_tokens": 128,
+          "finish_reason": "max_new_tokens",
+          "generation_truncated": true,
+          "elapsed_seconds": 5.498493400009465,
+          "tokens_per_second": 23.279104054172304,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          },
+          "semantic_correctness": "requires human review"
+        },
+        {
+          "index": 46,
+          "category": "ai_ml",
+          "expected": "It motivates verification with trusted sources or deterministic tools.",
+          "response": "In a project, hallucination plays a crucial role in the creative process, allowing individuals to tap into their subconscious mind and generate innovative ideas. By experiencing vivid, often illogical, hallucinations, people can tap into their subconscious mind and uncover novel solutions to complex problems.\n\nHidden knowledge can be gained through hallucination, enabling individuals to bypass conventional thinking and explore unconventional concepts. For instance, a person might experience a vivid dream that reveals a hidden solution to a problem, or a hallucination can lead to a breakthrough in a project.\n\nHidden knowledge can also be used to create new products, services, or experiences. By",
+          "generated_tokens": 128,
+          "finish_reason": "max_new_tokens",
+          "generation_truncated": true,
+          "elapsed_seconds": 5.837096399991424,
+          "tokens_per_second": 21.92871099408056,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          },
+          "semantic_correctness": "requires human review"
+        },
+        {
+          "index": 47,
+          "category": "ai_ml",
+          "expected": "LoRA quality depends on data, target modules, rank, and training settings; it is not guaranteed to help.",
+          "response": "One limitation or caution related to LoRa is that it is not suitable for all types of data, such as audio or video, as it may not be able to handle complex audio or video formats. Additionally, LoRa may not be suitable for data that requires high-quality audio or video quality, as it may not be able to handle the high-quality audio or video formats.",
+          "generated_tokens": 78,
+          "finish_reason": "eos",
+          "generation_truncated": false,
+          "elapsed_seconds": 4.828191399996285,
+          "tokens_per_second": 16.155117628530636,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          },
+          "semantic_correctness": "requires human review"
+        },
+        {
+          "index": 48,
+          "category": "arithmetic",
+          "expected": "667",
+          "response": "To find the answer to the problem, we need to subtract 125 from 792. \n\n792 - 125 = 667\n\nSo, the answer to the problem is 667.",
+          "generated_tokens": 52,
+          "finish_reason": "eos",
+          "generation_truncated": false,
+          "elapsed_seconds": 3.1869573000003584,
+          "tokens_per_second": 16.316503518887483,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          },
+          "arithmetic_numerically_correct": true,
+          "arithmetic_numeric_only_format": false,
+          "arithmetic_format_compliant": false,
+          "semantic_correctness": "requires human review"
+        }
+      ]
+    },
+    "advanced_lora": {
+      "model": "advanced_lora",
+      "adapter_dir": "adapters\\SmolLM2-135M-Instruct-lora-r8-advanced",
+      "model_load_seconds": 0.9368113999953493,
+      "validation_loss": 2.349641482619678,
+      "validation_perplexity": 10.481811139538,
+      "objective_metrics": {
+        "exact_reference_matches": 0,
+        "exact_reference_count": 49,
+        "exact_reference_accuracy": 0.0,
+        "arithmetic_numerically_correct": 0,
+        "arithmetic_numeric_only_responses": 9,
+        "arithmetic_format_compliant": 0,
+        "arithmetic_count": 10,
+        "arithmetic_numerical_accuracy": 0.0,
+        "arithmetic_numeric_only_rate": 0.9,
+        "arithmetic_format_compliance": 0.0
+      },
+      "semantic_review": {
+        "status": "not automatically assessed",
+        "reason": "Exact wording and numeric checks do not establish semantic correctness; review each response against its prompt.",
+        "responses_pending_review": 49
+      },
+      "resources_before": {
+        "available_ram_gb": 5.773860931396484,
+        "process_rss_gb": 0.8599357604980469
+      },
+      "resources_after_load": {
+        "available_ram_gb": 5.796630859375,
+        "process_rss_gb": 0.8912391662597656
+      },
+      "resource_usage": {
+        "system_cpu_avg_percent": 60.278703703703705,
+        "system_cpu_peak_percent": 71.4,
+        "process_peak_rss_gb": 0.9952621459960938,
+        "system_available_ram_min_gb": 5.673381805419922
+      },
+      "responses": [
+        {
+          "index": 0,
+          "category": "instruction_following",
+          "expected": "The result is apple, pear, plum.",
+          "response": "apple",
+          "generated_tokens": 2,
+          "finish_reason": "eos",
+          "generation_truncated": false,
+          "elapsed_seconds": 0.1983269000047585,
+          "tokens_per_second": 10.084360719357855,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          },
+          "semantic_correctness": "requires human review"
+        },
+        {
+          "index": 1,
+          "category": "python_cs",
+          "expected": "Decorators can obscure call behavior, so preserve metadata and document important effects.",
+          "response": "A decorator can only be used with decorators.",
+          "generated_tokens": 11,
+          "finish_reason": "eos",
+          "generation_truncated": false,
+          "elapsed_seconds": 0.6261691999970935,
+          "tokens_per_second": 17.56713680591613,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          },
+          "semantic_correctness": "requires human review"
+        },
+        {
+          "index": 2,
+          "category": "python_cs",
+          "expected": "An environment does not automatically make dependency versions reproducible; record them.",
+          "response": "A virtual environment can limit the number of Python processes that can be started.",
+          "generated_tokens": 16,
+          "finish_reason": "eos",
+          "generation_truncated": false,
+          "elapsed_seconds": 0.8885376999969594,
+          "tokens_per_second": 18.007114385866522,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          },
+          "semantic_correctness": "requires human review"
+        },
+        {
+          "index": 3,
+          "category": "ai_ml",
+          "expected": "Nearby vectors are not guaranteed to express a human-interpretable relationship.",
+          "response": "The embedding of a tensor may not be the same as the embedding of a scalar.",
+          "generated_tokens": 18,
+          "finish_reason": "eos",
+          "generation_truncated": false,
+          "elapsed_seconds": 1.0400310999975773,
+          "tokens_per_second": 17.307174756641345,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          },
+          "semantic_correctness": "requires human review"
+        },
+        {
+          "index": 4,
+          "category": "ai_ml",
+          "expected": "LoRA adapts selected model layers with trainable low-rank matrices while freezing the original weights.",
+          "response": "LoRa is a low-level wireless communication protocol that allows devices to communicate with each other.",
+          "generated_tokens": 20,
+          "finish_reason": "eos",
+          "generation_truncated": false,
+          "elapsed_seconds": 1.1306452999997418,
+          "tokens_per_second": 17.68901352175131,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          },
+          "semantic_correctness": "requires human review"
+        },
+        {
+          "index": 5,
+          "category": "arithmetic",
+          "expected": "25.6",
+          "response": "10",
+          "generated_tokens": 3,
+          "finish_reason": "eos",
+          "generation_truncated": false,
+          "elapsed_seconds": 0.27034429999184795,
+          "tokens_per_second": 11.096960431902811,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          },
+          "arithmetic_numerically_correct": false,
+          "arithmetic_numeric_only_format": true,
+          "arithmetic_format_compliant": false,
+          "semantic_correctness": "requires human review"
+        },
+        {
+          "index": 6,
+          "category": "instruction_following",
+          "expected": "{\"answer\": \"apple, pear, plum\"}",
+          "response": "{\n  \"answer\": \"apple\"\n}",
+          "generated_tokens": 11,
+          "finish_reason": "eos",
+          "generation_truncated": false,
+          "elapsed_seconds": 0.6684702000056859,
+          "tokens_per_second": 16.455482981749128,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          },
+          "semantic_correctness": "requires human review"
+        },
+        {
+          "index": 7,
+          "category": "ai_ml",
+          "expected": "It supplies numeric features that later model layers can transform using context.",
+          "response": "Embedding can be used to transform data into a common representation, such as a vector or a tensor.",
+          "generated_tokens": 22,
+          "finish_reason": "eos",
+          "generation_truncated": false,
+          "elapsed_seconds": 1.255418799992185,
+          "tokens_per_second": 17.524032617750308,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          },
+          "semantic_correctness": "requires human review"
+        },
+        {
+          "index": 8,
+          "category": "conversation_context",
+          "expected": "Quantization represents model values with fewer bits than the original representation.",
+          "response": "Quantization is a process of reducing the number of bits needed to represent a signal.",
+          "generated_tokens": 18,
+          "finish_reason": "eos",
+          "generation_truncated": false,
+          "elapsed_seconds": 1.0595106000109809,
+          "tokens_per_second": 16.988975853392546,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          },
+          "semantic_correctness": "requires human review"
+        },
+        {
+          "index": 9,
+          "category": "python_cs",
+          "expected": "A virtual environment isolates installed packages for one project.",
+          "response": "A virtual environment is a container that contains a set of Python modules.",
+          "generated_tokens": 15,
+          "finish_reason": "eos",
+          "generation_truncated": false,
+          "elapsed_seconds": 0.7952181000000564,
+          "tokens_per_second": 18.862749728658006,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          },
+          "semantic_correctness": "requires human review"
+        },
+        {
+          "index": 10,
+          "category": "conversation_context",
+          "expected": "A hallucination is a plausible-sounding model output that is unsupported or false.",
+          "response": "A hallucination is a mental state that is not real.",
+          "generated_tokens": 13,
+          "finish_reason": "eos",
+          "generation_truncated": false,
+          "elapsed_seconds": 0.7805417999916244,
+          "tokens_per_second": 16.655097779695456,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          },
+          "semantic_correctness": "requires human review"
+        },
+        {
+          "index": 11,
+          "category": "python_cs",
+          "expected": "Use `@property` to expose a method through attribute-style access.",
+          "response": "A decorator can be used to modify the behavior of a function without modifying the original function.",
+          "generated_tokens": 19,
+          "finish_reason": "eos",
+          "generation_truncated": false,
+          "elapsed_seconds": 1.0800314000080107,
+          "tokens_per_second": 17.592081118992535,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          },
+          "semantic_correctness": "requires human review"
+        },
+        {
+          "index": 12,
+          "category": "python_cs",
+          "expected": "A unit test checks a small piece of behavior using controlled inputs and expected results.",
+          "response": "A unit test is a small piece of code that checks a function or module's behavior.",
+          "generated_tokens": 19,
+          "finish_reason": "eos",
+          "generation_truncated": false,
+          "elapsed_seconds": 1.1071698000014294,
+          "tokens_per_second": 17.160872704417578,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          },
+          "semantic_correctness": "requires human review"
+        },
+        {
+          "index": 13,
+          "category": "ai_ml",
+          "expected": "Fluency and confidence are not reliable evidence that a claim is correct.",
+          "response": "The hallucination is not a reliable indicator of reality.",
+          "generated_tokens": 12,
+          "finish_reason": "eos",
+          "generation_truncated": false,
+          "elapsed_seconds": 0.7409218999964651,
+          "tokens_per_second": 16.196039015795392,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          },
+          "semantic_correctness": "requires human review"
+        },
+        {
+          "index": 14,
+          "category": "reasoning",
+          "expected": "We cannot establish causation from correlation alone.",
+          "response": "The measurements are not independent.",
+          "generated_tokens": 7,
+          "finish_reason": "eos",
+          "generation_truncated": false,
+          "elapsed_seconds": 0.4510163999948418,
+          "tokens_per_second": 15.52049991991435,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          },
+          "semantic_correctness": "requires human review"
+        },
+        {
+          "index": 15,
+          "category": "reasoning",
+          "expected": "No. One observation does not necessarily invalidate the trend.",
+          "response": "No, the trend is false.",
+          "generated_tokens": 8,
+          "finish_reason": "eos",
+          "generation_truncated": false,
+          "elapsed_seconds": 0.4917589999968186,
+          "tokens_per_second": 16.268131340863626,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          },
+          "semantic_correctness": "requires human review"
+        },
+        {
+          "index": 16,
+          "category": "ai_ml",
+          "expected": "Understanding embedding helps an engineer make informed design and debugging choices. An embedding is a learned vector that represents a token or another input item.",
+          "response": "Understanding embedding helps a new engineer understand how data is stored and how it is used.",
+          "generated_tokens": 18,
+          "finish_reason": "eos",
+          "generation_truncated": false,
+          "elapsed_seconds": 0.9384872999944491,
+          "tokens_per_second": 19.179801367697213,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          },
+          "semantic_correctness": "requires human review"
+        },
+        {
+          "index": 17,
+          "category": "instruction_following",
+          "expected": "apple, pear, plum",
+          "response": "apple",
+          "generated_tokens": 2,
+          "finish_reason": "eos",
+          "generation_truncated": false,
+          "elapsed_seconds": 0.19255980000889394,
+          "tokens_per_second": 10.386383865727032,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          },
+          "semantic_correctness": "requires human review"
+        },
+        {
+          "index": 18,
+          "category": "arithmetic",
+          "expected": "22",
+          "response": "13",
+          "generated_tokens": 3,
+          "finish_reason": "eos",
+          "generation_truncated": false,
+          "elapsed_seconds": 0.20741640000778716,
+          "tokens_per_second": 14.463658610830047,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          },
+          "arithmetic_numerically_correct": false,
+          "arithmetic_numeric_only_format": true,
+          "arithmetic_format_compliant": false,
+          "semantic_correctness": "requires human review"
+        },
+        {
+          "index": 19,
+          "category": "ai_ml",
+          "expected": "A hallucination is a plausible-sounding model output that is unsupported or false.",
+          "response": "Hidden thinking or perception of a new, often false, reality.",
+          "generated_tokens": 15,
+          "finish_reason": "eos",
+          "generation_truncated": false,
+          "elapsed_seconds": 0.794959300008486,
+          "tokens_per_second": 18.868890520357304,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          },
+          "semantic_correctness": "requires human review"
+        },
+        {
+          "index": 20,
+          "category": "arithmetic",
+          "expected": "905",
+          "response": "1080",
+          "generated_tokens": 5,
+          "finish_reason": "eos",
+          "generation_truncated": false,
+          "elapsed_seconds": 0.3237171000073431,
+          "tokens_per_second": 15.445585049064697,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          },
+          "arithmetic_numerically_correct": false,
+          "arithmetic_numeric_only_format": true,
+          "arithmetic_format_compliant": false,
+          "semantic_correctness": "requires human review"
+        },
+        {
+          "index": 21,
+          "category": "python_cs",
+          "expected": "Understanding Python virtual environments helps an engineer make informed design and debugging choices. A virtual environment isolates installed packages for one project.",
+          "response": "Understanding virtual environments helps a new engineer understand how to manage dependencies and dependencies in a project.",
+          "generated_tokens": 19,
+          "finish_reason": "eos",
+          "generation_truncated": false,
+          "elapsed_seconds": 0.9747271999949589,
+          "tokens_per_second": 19.492633426150686,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          },
+          "semantic_correctness": "requires human review"
+        },
+        {
+          "index": 22,
+          "category": "conversation_context",
+          "expected": "A system prompt provides high-level instructions that shape how an assistant should respond.",
+          "response": "A system prompt is a prompt that is not a complete program.",
+          "generated_tokens": 14,
+          "finish_reason": "eos",
+          "generation_truncated": false,
+          "elapsed_seconds": 0.7875513000035426,
+          "tokens_per_second": 17.776619757896437,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          },
+          "semantic_correctness": "requires human review"
+        },
+        {
+          "index": 23,
+          "category": "arithmetic",
+          "expected": "91",
+          "response": "109",
+          "generated_tokens": 4,
+          "finish_reason": "eos",
+          "generation_truncated": false,
+          "elapsed_seconds": 0.26167279999936,
+          "tokens_per_second": 15.286265901575492,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          },
+          "arithmetic_numerically_correct": false,
+          "arithmetic_numeric_only_format": true,
+          "arithmetic_format_compliant": false,
+          "semantic_correctness": "requires human review"
+        },
+        {
+          "index": 24,
+          "category": "conversation_context",
+          "expected": "Data leakage happens when information from held-out evaluation examples influences training or model selection.",
+          "response": "Data leakage occurs when a dataset is used to train a model, and the model is trained on the same data.",
+          "generated_tokens": 24,
+          "finish_reason": "eos",
+          "generation_truncated": false,
+          "elapsed_seconds": 1.2254736000031698,
+          "tokens_per_second": 19.58426521790263,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          },
+          "semantic_correctness": "requires human review"
+        },
+        {
+          "index": 25,
+          "category": "conversation_context",
+          "expected": "Inference is using a fixed model to produce outputs rather than updating its parameters.",
+          "response": "A conclusion is a statement that is drawn from a set of premises.",
+          "generated_tokens": 15,
+          "finish_reason": "eos",
+          "generation_truncated": false,
+          "elapsed_seconds": 0.7871688000013819,
+          "tokens_per_second": 19.055633302505978,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          },
+          "semantic_correctness": "requires human review"
+        },
+        {
+          "index": 26,
+          "category": "instruction_following",
+          "expected": "apple, pear, plum",
+          "response": "apple",
+          "generated_tokens": 2,
+          "finish_reason": "eos",
+          "generation_truncated": false,
+          "elapsed_seconds": 0.1775333999976283,
+          "tokens_per_second": 11.265485818593675,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          },
+          "semantic_correctness": "requires human review"
+        },
+        {
+          "index": 27,
+          "category": "python_cs",
+          "expected": "A decorator wraps or transforms a function or class when it is defined.",
+          "response": "A decorator is a function that can modify the behavior of another function.",
+          "generated_tokens": 15,
+          "finish_reason": "eos",
+          "generation_truncated": false,
+          "elapsed_seconds": 0.7664434000034817,
+          "tokens_per_second": 19.57091678254632,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          },
+          "semantic_correctness": "requires human review"
+        },
+        {
+          "index": 28,
+          "category": "python_cs",
+          "expected": "Understanding Python decorators helps an engineer make informed design and debugging choices. A decorator wraps or transforms a function or class when it is defined.",
+          "response": "Understanding decorators helps a new engineer understand how to use decorators to improve code readability and maintainability.",
+          "generated_tokens": 22,
+          "finish_reason": "eos",
+          "generation_truncated": false,
+          "elapsed_seconds": 1.1153173000056995,
+          "tokens_per_second": 19.725328388511123,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          },
+          "semantic_correctness": "requires human review"
+        },
+        {
+          "index": 29,
+          "category": "arithmetic",
+          "expected": "16",
+          "response": "10",
+          "generated_tokens": 3,
+          "finish_reason": "eos",
+          "generation_truncated": false,
+          "elapsed_seconds": 0.21191820000240114,
+          "tokens_per_second": 14.156405631824018,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          },
+          "arithmetic_numerically_correct": false,
+          "arithmetic_numeric_only_format": true,
+          "arithmetic_format_compliant": false,
+          "semantic_correctness": "requires human review"
+        },
+        {
+          "index": 30,
+          "category": "arithmetic",
+          "expected": "23",
+          "response": "14",
+          "generated_tokens": 3,
+          "finish_reason": "eos",
+          "generation_truncated": false,
+          "elapsed_seconds": 0.20711669999582227,
+          "tokens_per_second": 14.484587674777131,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          },
+          "arithmetic_numerically_correct": false,
+          "arithmetic_numeric_only_format": true,
+          "arithmetic_format_compliant": false,
+          "semantic_correctness": "requires human review"
+        },
+        {
+          "index": 31,
+          "category": "reasoning",
+          "expected": "No. The timing alone does not prove causation.",
+          "response": "No.",
+          "generated_tokens": 3,
+          "finish_reason": "eos",
+          "generation_truncated": false,
+          "elapsed_seconds": 0.22598529999959283,
+          "tokens_per_second": 13.275199758592287,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          },
+          "semantic_correctness": "requires human review"
+        },
+        {
+          "index": 32,
+          "category": "arithmetic",
+          "expected": "20",
+          "response": "11",
+          "generated_tokens": 3,
+          "finish_reason": "eos",
+          "generation_truncated": false,
+          "elapsed_seconds": 0.2333029000001261,
+          "tokens_per_second": 12.858820014660678,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          },
+          "arithmetic_numerically_correct": false,
+          "arithmetic_numeric_only_format": true,
+          "arithmetic_format_compliant": false,
+          "semantic_correctness": "requires human review"
+        },
+        {
+          "index": 33,
+          "category": "python_cs",
+          "expected": "Use `assert parse('3') == 3` to verify one simple parser case.",
+          "response": "Python unit tests can help you write unit tests that can be run independently.",
+          "generated_tokens": 16,
+          "finish_reason": "eos",
+          "generation_truncated": false,
+          "elapsed_seconds": 0.8111090999882435,
+          "tokens_per_second": 19.726076307406622,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          },
+          "semantic_correctness": "requires human review"
+        },
+        {
+          "index": 34,
+          "category": "arithmetic",
+          "expected": "308",
+          "response": "168",
+          "generated_tokens": 4,
+          "finish_reason": "eos",
+          "generation_truncated": false,
+          "elapsed_seconds": 0.2924421999923652,
+          "tokens_per_second": 13.67791652540033,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          },
+          "arithmetic_numerically_correct": false,
+          "arithmetic_numeric_only_format": true,
+          "arithmetic_format_compliant": false,
+          "semantic_correctness": "requires human review"
+        },
+        {
+          "index": 35,
+          "category": "arithmetic",
+          "expected": "953",
+          "response": "1,050",
+          "generated_tokens": 6,
+          "finish_reason": "eos",
+          "generation_truncated": false,
+          "elapsed_seconds": 0.3858228000026429,
+          "tokens_per_second": 15.551180490004478,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          },
+          "arithmetic_numerically_correct": false,
+          "arithmetic_numeric_only_format": false,
+          "arithmetic_format_compliant": false,
+          "semantic_correctness": "requires human review"
+        },
+        {
+          "index": 36,
+          "category": "ai_ml",
+          "expected": "Understanding hallucination helps an engineer make informed design and debugging choices. A hallucination is a plausible-sounding model output that is unsupported or false.",
+          "response": "Understanding hallucination can help engineers make better decisions and avoid errors.",
+          "generated_tokens": 14,
+          "finish_reason": "eos",
+          "generation_truncated": false,
+          "elapsed_seconds": 0.7395696999883512,
+          "tokens_per_second": 18.92992641561777,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          },
+          "semantic_correctness": "requires human review"
+        },
+        {
+          "index": 37,
+          "category": "instruction_following",
+          "expected": "- apple, pear, plum",
+          "response": "apple, pear",
+          "generated_tokens": 4,
+          "finish_reason": "eos",
+          "generation_truncated": false,
+          "elapsed_seconds": 0.3024017999996431,
+          "tokens_per_second": 13.227434492799715,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          },
+          "semantic_correctness": "requires human review"
+        },
+        {
+          "index": 38,
+          "category": "reasoning",
+          "expected": "Yes, it is plausible, but the observation alone does not prove it.",
+          "response": "Yes. The shop sold more umbrellas on a rainy day.",
+          "generated_tokens": 15,
+          "finish_reason": "eos",
+          "generation_truncated": false,
+          "elapsed_seconds": 0.8355948999960674,
+          "tokens_per_second": 17.9512823738759,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          },
+          "semantic_correctness": "requires human review"
+        },
+        {
+          "index": 39,
+          "category": "ai_ml",
+          "expected": "It reduces the number of trainable parameters and stores a compact adapter.",
+          "response": "LoRA can help a project with a large number of tasks and a large number of tasks to be completed in a single task.",
+          "generated_tokens": 27,
+          "finish_reason": "eos",
+          "generation_truncated": false,
+          "elapsed_seconds": 1.3951206999918213,
+          "tokens_per_second": 19.353164210206533,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          },
+          "semantic_correctness": "requires human review"
+        },
+        {
+          "index": 40,
+          "category": "reasoning",
+          "expected": "No. A nearby road closure does not prove the museum is closed.",
+          "response": "No, it only shows that the road closure is beside the museum.",
+          "generated_tokens": 15,
+          "finish_reason": "eos",
+          "generation_truncated": false,
+          "elapsed_seconds": 0.8100513999961549,
+          "tokens_per_second": 18.517343467428365,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          },
+          "semantic_correctness": "requires human review"
+        },
+        {
+          "index": 41,
+          "category": "ai_ml",
+          "expected": "Understanding LoRA helps an engineer make informed design and debugging choices. LoRA adapts selected model layers with trainable low-rank matrices while freezing the original weights.",
+          "response": "Understanding LoRA helps engineers understand the limitations of LoRA and how to use LoRA in their code.",
+          "generated_tokens": 22,
+          "finish_reason": "eos",
+          "generation_truncated": false,
+          "elapsed_seconds": 1.1237114999967162,
+          "tokens_per_second": 19.57797886740884,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          },
+          "semantic_correctness": "requires human review"
+        },
+        {
+          "index": 42,
+          "category": "ai_ml",
+          "expected": "An embedding is a learned vector that represents a token or another input item.",
+          "response": "An embedding is a way to represent a vector as a list of vectors.",
+          "generated_tokens": 16,
+          "finish_reason": "eos",
+          "generation_truncated": false,
+          "elapsed_seconds": 0.8123689000058221,
+          "tokens_per_second": 19.69548563452556,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          },
+          "semantic_correctness": "requires human review"
+        },
+        {
+          "index": 43,
+          "category": "python_cs",
+          "expected": "Understanding Python unit tests helps an engineer make informed design and debugging choices. A unit test checks a small piece of behavior using controlled inputs and expected results.",
+          "response": "Understanding unit tests helps a new engineer write unit tests that can be run independently.",
+          "generated_tokens": 17,
+          "finish_reason": "eos",
+          "generation_truncated": false,
+          "elapsed_seconds": 0.8820205999945756,
+          "tokens_per_second": 19.273926255355658,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          },
+          "semantic_correctness": "requires human review"
+        },
+        {
+          "index": 44,
+          "category": "python_cs",
+          "expected": "Tests that mirror implementation details may pass while user-visible behavior is broken.",
+          "response": "Unit tests are not always reliable.",
+          "generated_tokens": 8,
+          "finish_reason": "eos",
+          "generation_truncated": false,
+          "elapsed_seconds": 0.43726669999887235,
+          "tokens_per_second": 18.29547047607474,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          },
+          "semantic_correctness": "requires human review"
+        },
+        {
+          "index": 45,
+          "category": "python_cs",
+          "expected": "Activate the project environment or call its Python executable directly.",
+          "response": "Virtual environments help isolate dependencies and provide a more consistent environment.",
+          "generated_tokens": 13,
+          "finish_reason": "eos",
+          "generation_truncated": false,
+          "elapsed_seconds": 0.6713434999983292,
+          "tokens_per_second": 19.36415560742355,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          },
+          "semantic_correctness": "requires human review"
+        },
+        {
+          "index": 46,
+          "category": "ai_ml",
+          "expected": "It motivates verification with trusted sources or deterministic tools.",
+          "response": "It can be used to simulate real-world scenarios, such as a character's thoughts or a virtual environment.",
+          "generated_tokens": 23,
+          "finish_reason": "eos",
+          "generation_truncated": false,
+          "elapsed_seconds": 1.1489746000006562,
+          "tokens_per_second": 20.017848958529513,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          },
+          "semantic_correctness": "requires human review"
+        },
+        {
+          "index": 47,
+          "category": "ai_ml",
+          "expected": "LoRA quality depends on data, target modules, rank, and training settings; it is not guaranteed to help.",
+          "response": "LoRA can be limited by the number of training samples.",
+          "generated_tokens": 13,
+          "finish_reason": "eos",
+          "generation_truncated": false,
+          "elapsed_seconds": 0.7262265000026673,
+          "tokens_per_second": 17.900751349547633,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          },
+          "semantic_correctness": "requires human review"
+        },
+        {
+          "index": 48,
+          "category": "arithmetic",
+          "expected": "667",
+          "response": "124",
+          "generated_tokens": 4,
+          "finish_reason": "eos",
+          "generation_truncated": false,
+          "elapsed_seconds": 0.24267610000970308,
+          "tokens_per_second": 16.482875733704578,
+          "exact_reference_match": false,
+          "quality_review": {
+            "semantic_correctness": "requires human review",
+            "relevance": "requires human review",
+            "instruction_following": "requires human review",
+            "clarity": "requires human review"
+          },
+          "arithmetic_numerically_correct": false,
+          "arithmetic_numeric_only_format": true,
+          "arithmetic_format_compliant": false,
+          "semantic_correctness": "requires human review"
+        }
+      ]
+    }
+  },
+  "tool_assisted_results": {
+    "status": "not run",
+    "note": "Calculator and retrieval results are measured separately in hybrid chat; they are not included in raw model metrics."
+  },
+  "total_elapsed_seconds": 266.72645029998966
+}

@@ -1,0 +1,53 @@
+{
+  "model": "TinyGPT",
+  "parameters": 107904,
+  "vocabulary_size": 45,
+  "completed_steps": 500,
+  "training_loss": 2.5428881645202637,
+  "validation_loss": 2.614802122116089,
+  "perplexity": 13.664512205594741,
+  "elapsed_seconds": 16.604302499996265,
+  "segment_elapsed_seconds": 10.569559600000503,
+  "training_started_from_step": 100,
+  "checkpoint": "checkpoints\\tinygpt-extended\\step-500.pt",
+  "training_loss_graph": "results\\tinygpt-extended\\step-500\\training_loss.png",
+  "validation_loss_graph": "results\\tinygpt-extended\\step-500\\validation_loss.png",
+  "samples": [
+    {
+      "prompt": "Learning about language models begins",
+      "text": "Learning about language models begins mpr at antuvas ns hideng ttlcerant arare atend.",
+      "generated_tokens": 48,
+      "elapsed_seconds": 0.0829265999927884,
+      "tokens_per_second": 578.8251297433424,
+      "temperature": 0.8,
+      "top_k": 20,
+      "seed": 1234
+    },
+    {
+      "prompt": "A neural network learns by",
+      "text": "A neural network learns by mpr at antuvas ns hideng ttlcerant arare atend.",
+      "generated_tokens": 48,
+      "elapsed_seconds": 0.08866570000827778,
+      "tokens_per_second": 541.3592854454287,
+      "temperature": 0.8,
+      "top_k": 20,
+      "seed": 1234
+    }
+  ],
+  "system_cpu_avg_percent": 76.63260824426087,
+  "system_cpu_peak_percent": 97.2,
+  "process_peak_rss_mb": 318.9296875,
+  "system_available_ram_min_mb": 2331.83203125,
+  "segment_resource_usage": {
+    "system_cpu_avg_percent": 81.0,
+    "system_cpu_peak_percent": 97.2,
+    "process_peak_rss_mb": 318.9296875,
+    "system_available_ram_min_mb": 2331.83203125
+  },
+  "cumulative_resource_usage": {
+    "system_cpu_avg_percent": 76.63260824426087,
+    "system_cpu_peak_percent": 97.2,
+    "process_peak_rss_mb": 318.9296875,
+    "system_available_ram_min_mb": 2331.83203125
+  }
+}

@@ -1,0 +1,10 @@
+{"instruction": "What does a causal attention mask prevent?", "input": "", "output": "It prevents each position in a decoder from attending to later tokens that it should predict rather than observe."}
+{"instruction": "What must an object implement to act as an iterator?", "input": "", "output": "It must provide `__iter__` and `__next__`, with `__next__` raising `StopIteration` when values are exhausted."}
+{"instruction": "Why should an HTTP request specify a timeout?", "input": "", "output": "A timeout bounds how long the program waits for a stalled server instead of hanging indefinitely."}
+{"instruction": "Which measurements help compare two inference runs?", "input": "", "output": "Record prompt and output token counts, elapsed time, tokens per second, model settings, and the hardware used."}
+{"instruction": "What does multimodal AI mean?", "input": "", "output": "A multimodal system can process or produce more than one data type, such as text together with images or audio."}
+{"instruction": "What does a context limit constrain in a language model?", "input": "", "output": "It limits how many tokens the model can consider in one input sequence, including any prompt and supplied history."}
+{"instruction": "What is a context window in a Transformer?", "input": "", "output": "It is the maximum sequence length the model can process in one forward context."}
+{"instruction": "How should a Python function handle an invalid input value?", "input": "", "output": "Raise a specific exception such as `ValueError` and include a message that explains which value was invalid."}
+{"instruction": "What is a keyword-only function parameter?", "input": "", "output": "It is a parameter that callers must provide by name, which can make calls clearer and prevent positional mix-ups."}
+{"instruction": "How does a random seed help a data analysis?", "input": "", "output": "A fixed seed makes randomized operations reproducible, although software versions and hardware can still affect exact results."}

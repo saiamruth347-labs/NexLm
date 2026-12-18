@@ -1,0 +1,464 @@
+{
+  "evaluation_scope": "hybrid routing and curated responses; model inference included",
+  "model": "lora",
+  "model_load_seconds": 1.3269792000000962,
+  "routing_accuracy": {
+    "correct": 18,
+    "total": 18,
+    "rate": 1.0
+  },
+  "calculator": {
+    "safe_cases_correct": 4,
+    "safe_cases_total": 4,
+    "numeric_cases_correct": 2,
+    "numeric_cases_total": 2
+  },
+  "retrieval_relevance": {
+    "relevant": 5,
+    "expected_topics": 5,
+    "rate": 1.0,
+    "all_returned_citations_valid": true,
+    "cited_responses": 5
+  },
+  "context_switching": {
+    "clean": 1,
+    "checked": 1
+  },
+  "response_quality": {
+    "passed": 14,
+    "scored": 15,
+    "rate": 0.9333333333333333,
+    "model_generated_quality": "scored against the declared phrase checks"
+  },
+  "latency_seconds": {
+    "mean": 0.30221178333340504,
+    "p95": 5.433404500000506,
+    "maximum": 5.433404500000506
+  },
+  "memory": {
+    "before_gb": {
+      "available_ram_gb": 3.2838592529296875,
+      "process_rss_gb": 0.022129058837890625
+    },
+    "after_gb": {
+      "available_ram_gb": 2.6593246459960938,
+      "process_rss_gb": 0.8803634643554688
+    },
+    "sampled_usage": {
+      "system_cpu_avg_percent": 65.37272727272727,
+      "system_cpu_peak_percent": 73.1,
+      "process_peak_rss_gb": 0.8803825378417969,
+      "system_available_ram_min_gb": 2.6517791748046875
+    }
+  },
+  "cases": [
+    {
+      "id": "greeting",
+      "request": "hii",
+      "expected_source": "direct_response",
+      "actual_source": "direct_response",
+      "expected_entry": null,
+      "actual_entry": null,
+      "response": "Hi! I'm NexLM, a local AI assistant powered by SmolLM2-135M-Instruct. What would you like to work on?",
+      "citations": [],
+      "citations_valid": true,
+      "elapsed_seconds": 0.0002720000002227607,
+      "routing_correct": true,
+      "retrieval_relevant": null,
+      "response_quality_pass": true,
+      "response_quality_checks": {
+        "required_fragments": [
+          "nexlm",
+          "smollm2"
+        ],
+        "forbidden_fragments": [],
+        "expected_response_match": true
+      },
+      "context_switch_clean": null
+    },
+    {
+      "id": "identity",
+      "request": "Who are you?",
+      "expected_source": "direct_response",
+      "actual_source": "direct_response",
+      "expected_entry": null,
+      "actual_entry": null,
+      "response": "I'm NexLM, a local AI assistant powered by SmolLM2-135M-Instruct. When the LoRA model is selected, I also use the custom NexLM LoRA adapter. Hybrid mode provides a reviewed local knowledge base and a safe arithmetic calculator.",
+      "citations": [],
+      "citations_valid": true,
+      "elapsed_seconds": 0.0003927999996449216,
+      "routing_correct": true,
+      "retrieval_relevant": null,
+      "response_quality_pass": true,
+      "response_quality_checks": {
+        "required_fragments": [
+          "nexlm",
+          "smollm2",
+          "lora"
+        ],
+        "forbidden_fragments": [],
+        "expected_response_match": true
+      },
+      "context_switch_clean": null
+    },
+    {
+      "id": "capabilities",
+      "request": "How can you help me?",
+      "expected_source": "direct_response",
+      "actual_source": "direct_response",
+      "expected_entry": null,
+      "actual_entry": null,
+      "response": "I can chat with the local model. In hybrid mode, I can also answer questions covered by my reviewed local knowledge base with source references, and calculate supported arithmetic such as percentages, powers, parentheses, and negative numbers. I don't browse the internet, inspect arbitrary files, or execute arbitrary code, and model-generated answers can be incomplete or wrong.",
+      "citations": [],
+      "citations_valid": true,
+      "elapsed_seconds": 0.00015869999970163917,
+      "routing_correct": true,
+      "retrieval_relevant": null,
+      "response_quality_pass": true,
+      "response_quality_checks": {
+        "required_fragments": [
+          "reviewed local knowledge base",
+          "supported arithmetic"
+        ],
+        "forbidden_fragments": [],
+        "expected_response_match": true
+      },
+      "context_switch_clean": null
+    },
+    {
+      "id": "thanks",
+      "request": "Thank you!",
+      "expected_source": "direct_response",
+      "actual_source": "direct_response",
+      "expected_entry": null,
+      "actual_entry": null,
+      "response": "You're welcome!",
+      "citations": [],
+      "citations_valid": true,
+      "elapsed_seconds": 8.600000001024455e-06,
+      "routing_correct": true,
+      "retrieval_relevant": null,
+      "response_quality_pass": true,
+      "response_quality_checks": {
+        "required_fragments": [
+          "welcome"
+        ],
+        "forbidden_fragments": [],
+        "expected_response_match": true
+      },
+      "context_switch_clean": null
+    },
+    {
+      "id": "farewell",
+      "request": "Goodbye.",
+      "expected_source": "direct_response",
+      "actual_source": "direct_response",
+      "expected_entry": null,
+      "actual_entry": null,
+      "response": "Goodbye! Take care.",
+      "citations": [],
+      "citations_valid": true,
+      "elapsed_seconds": 7.900000127847306e-06,
+      "routing_correct": true,
+      "retrieval_relevant": null,
+      "response_quality_pass": true,
+      "response_quality_checks": {
+        "required_fragments": [
+          "goodbye"
+        ],
+        "forbidden_fragments": [],
+        "expected_response_match": true
+      },
+      "context_switch_clean": null
+    },
+    {
+      "id": "calculator-percentage",
+      "request": "What is 15 percent of 240?",
+      "expected_source": "calculator",
+      "actual_source": "calculator",
+      "expected_entry": null,
+      "actual_entry": null,
+      "response": "36",
+      "citations": [],
+      "citations_valid": true,
+      "elapsed_seconds": 0.0030670000005557085,
+      "routing_correct": true,
+      "retrieval_relevant": null,
+      "response_quality_pass": true,
+      "response_quality_checks": {
+        "required_fragments": [],
+        "forbidden_fragments": [],
+        "expected_response_match": true
+      },
+      "context_switch_clean": null
+    },
+    {
+      "id": "calculator-negative-power",
+      "request": "What is (-8 + 3) ^ 2?",
+      "expected_source": "calculator",
+      "actual_source": "calculator",
+      "expected_entry": null,
+      "actual_entry": null,
+      "response": "25",
+      "citations": [],
+      "citations_valid": true,
+      "elapsed_seconds": 9.520000003249152e-05,
+      "routing_correct": true,
+      "retrieval_relevant": null,
+      "response_quality_pass": true,
+      "response_quality_checks": {
+        "required_fragments": [],
+        "forbidden_fragments": [],
+        "expected_response_match": true
+      },
+      "context_switch_clean": null
+    },
+    {
+      "id": "calculator-division-by-zero",
+      "request": "Calculate 8 / 0",
+      "expected_source": "calculator_error",
+      "actual_source": "calculator_error",
+      "expected_entry": null,
+      "actual_entry": null,
+      "response": "Cannot divide by zero.",
+      "citations": [],
+      "citations_valid": true,
+      "elapsed_seconds": 4.7900000026857015e-05,
+      "routing_correct": true,
+      "retrieval_relevant": null,
+      "response_quality_pass": true,
+      "response_quality_checks": {
+        "required_fragments": [],
+        "forbidden_fragments": [],
+        "expected_response_match": true
+      },
+      "context_switch_clean": null
+    },
+    {
+      "id": "calculator-unsupported-operation",
+      "request": "What is the square root of 81?",
+      "expected_source": "calculator_abstained",
+      "actual_source": "calculator_abstained",
+      "expected_entry": null,
+      "actual_entry": null,
+      "response": "I can't safely calculate that form yet. Try a supported expression such as '(12 + 8) * 3' or '15% of 240'.",
+      "citations": [],
+      "citations_valid": true,
+      "elapsed_seconds": 4.840000019612489e-05,
+      "routing_correct": true,
+      "retrieval_relevant": null,
+      "response_quality_pass": null,
+      "response_quality_checks": null,
+      "context_switch_clean": null
+    },
+    {
+      "id": "retrieval-data-science",
+      "request": "What is data science?",
+      "expected_source": "retrieved_knowledge",
+      "actual_source": "retrieved_knowledge",
+      "expected_entry": "data-science",
+      "actual_entry": "data-science",
+      "response": "Data science combines domain questions, data preparation, analysis, and modeling to produce evidence that supports a decision. For example, a team might clean sales records, compare seasonal patterns, and validate a demand forecast; biased, incomplete, or poorly collected data can make its conclusions misleading.",
+      "citations": [
+        "docs/10_llm_engineering_reference.md#Data science"
+      ],
+      "citations_valid": true,
+      "elapsed_seconds": 0.00027580000005400507,
+      "routing_correct": true,
+      "retrieval_relevant": true,
+      "response_quality_pass": true,
+      "response_quality_checks": {
+        "required_fragments": [
+          "data preparation",
+          "decision"
+        ],
+        "forbidden_fragments": [],
+        "expected_response_match": true
+      },
+      "context_switch_clean": null
+    },
+    {
+      "id": "retrieval-spelling-mistake",
+      "request": "How can I avoid AI haullinate the things?",
+      "expected_source": "retrieved_knowledge",
+      "actual_source": "retrieved_knowledge",
+      "expected_entry": "hallucinations",
+      "actual_entry": "hallucinations",
+      "response": "An AI hallucination is a fluent-sounding response that is false or unsupported by evidence. A made-up citation is one example; checking sources, using bounded deterministic tools, and expressing uncertainty can reduce risk but cannot guarantee correctness.",
+      "citations": [
+        "docs/10_llm_engineering_reference.md#AI hallucinations"
+      ],
+      "citations_valid": true,
+      "elapsed_seconds": 0.0003074000005653943,
+      "routing_correct": true,
+      "retrieval_relevant": true,
+      "response_quality_pass": true,
+      "response_quality_checks": {
+        "required_fragments": [
+          "unsupported by evidence"
+        ],
+        "forbidden_fragments": [],
+        "expected_response_match": true
+      },
+      "context_switch_clean": null
+    },
+    {
+      "id": "retrieval-technical-term",
+      "request": "Explain QLoRA.",
+      "expected_source": "retrieved_knowledge",
+      "actual_source": "retrieved_knowledge",
+      "expected_entry": "qlora",
+      "actual_entry": "qlora",
+      "response": "QLoRA combines a frozen, quantized base model with trainable LoRA adapters to reduce memory use during fine-tuning. A typical setup loads base weights in 4-bit form and computes adapter updates at a supported higher precision; hardware, kernels, and quantization choices affect compatibility and quality.",
+      "citations": [
+        "docs/10_llm_engineering_reference.md#QLoRA"
+      ],
+      "citations_valid": true,
+      "elapsed_seconds": 8.859999979904387e-05,
+      "routing_correct": true,
+      "retrieval_relevant": true,
+      "response_quality_pass": true,
+      "response_quality_checks": {
+        "required_fragments": [
+          "quantized base model",
+          "memory"
+        ],
+        "forbidden_fragments": [],
+        "expected_response_match": true
+      },
+      "context_switch_clean": null
+    },
+    {
+      "id": "context-switch-data-science",
+      "request": "Tell me about data science.",
+      "expected_source": "retrieved_knowledge",
+      "actual_source": "retrieved_knowledge",
+      "expected_entry": "data-science",
+      "actual_entry": "data-science",
+      "response": "Data science combines domain questions, data preparation, analysis, and modeling to produce evidence that supports a decision. For example, a team might clean sales records, compare seasonal patterns, and validate a demand forecast; biased, incomplete, or poorly collected data can make its conclusions misleading.",
+      "citations": [
+        "docs/10_llm_engineering_reference.md#Data science"
+      ],
+      "citations_valid": true,
+      "elapsed_seconds": 0.00011309999990771757,
+      "routing_correct": true,
+      "retrieval_relevant": true,
+      "response_quality_pass": null,
+      "response_quality_checks": null,
+      "context_switch_clean": null
+    },
+    {
+      "id": "context-switch-python",
+      "request": "What is Python?",
+      "expected_source": "retrieved_knowledge",
+      "actual_source": "retrieved_knowledge",
+      "expected_entry": "python-programming",
+      "actual_entry": "python-programming",
+      "response": "Python is a general-purpose programming language used for scripts, data work, and machine learning. For example, `sum([2, 3])` returns 5; Python packages and runtime behavior vary by environment, and untrusted input should not be executed as code.",
+      "citations": [
+        "docs/10_llm_engineering_reference.md#Python programming"
+      ],
+      "citations_valid": true,
+      "elapsed_seconds": 7.509999977628468e-05,
+      "routing_correct": true,
+      "retrieval_relevant": true,
+      "response_quality_pass": true,
+      "response_quality_checks": {
+        "required_fragments": [
+          "general-purpose programming language"
+        ],
+        "forbidden_fragments": [
+          "data science"
+        ],
+        "expected_response_match": true
+      },
+      "context_switch_clean": true
+    },
+    {
+      "id": "unsupported-live-request",
+      "request": "Can you browse the internet for today's weather?",
+      "expected_source": "direct_response",
+      "actual_source": "direct_response",
+      "expected_entry": null,
+      "actual_entry": null,
+      "response": "I can't access live websites or external files, or perform actions outside this local assistant. I won't pretend that I've completed them.",
+      "citations": [],
+      "citations_valid": true,
+      "elapsed_seconds": 2.6900000193563756e-05,
+      "routing_correct": true,
+      "retrieval_relevant": null,
+      "response_quality_pass": true,
+      "response_quality_checks": {
+        "required_fragments": [
+          "can't access live websites"
+        ],
+        "forbidden_fragments": [],
+        "expected_response_match": true
+      },
+      "context_switch_clean": null
+    },
+    {
+      "id": "uncertainty-unknown-technical",
+      "request": "Explain quantum teleportation.",
+      "expected_source": "uncertainty",
+      "actual_source": "uncertainty",
+      "expected_entry": null,
+      "actual_entry": null,
+      "response": "I don't have a reviewed local source that answers that question, so I won't guess.",
+      "citations": [],
+      "citations_valid": true,
+      "elapsed_seconds": 0.0003493000003800262,
+      "routing_correct": true,
+      "retrieval_relevant": null,
+      "response_quality_pass": true,
+      "response_quality_checks": {
+        "required_fragments": [
+          "won't guess"
+        ],
+        "forbidden_fragments": [],
+        "expected_response_match": true
+      },
+      "context_switch_clean": null
+    },
+    {
+      "id": "uncertainty-personal-fact",
+      "request": "What is my neighbor's favorite color?",
+      "expected_source": "uncertainty",
+      "actual_source": "uncertainty",
+      "expected_entry": null,
+      "actual_entry": null,
+      "response": "I don't have a reviewed local source that answers that question, so I won't guess.",
+      "citations": [],
+      "citations_valid": true,
+      "elapsed_seconds": 0.0010728999995990307,
+      "routing_correct": true,
+      "retrieval_relevant": null,
+      "response_quality_pass": null,
+      "response_quality_checks": null,
+      "context_switch_clean": null
+    },
+    {
+      "id": "general-conversation",
+      "request": "I had a tough day.",
+      "expected_source": "model_generated",
+      "actual_source": "model_generated",
+      "expected_entry": null,
+      "actual_entry": null,
+      "response": "You can use the following NexLM LoRA adapter:\n\n```\nNexLMLoRAAdapter adapter = NexLMLoRAAdapter.create(LoRAAdapter.class);\nNexLMLoRAModel model = NexLMLoRAModel.create(LoRAModel.class);\nNexLMLoRAModel model2 = NexLMLoRAModel.create(LoRAModel.class);\nNexLMLo",
+      "citations": [],
+      "citations_valid": true,
+      "elapsed_seconds": 5.433404500000506,
+      "routing_correct": true,
+      "retrieval_relevant": null,
+      "response_quality_pass": false,
+      "response_quality_checks": {
+        "required_fragments": [
+          "tough day"
+        ],
+        "forbidden_fragments": [],
+        "expected_response_match": true
+      },
+      "context_switch_clean": null
+    }
+  ]
+}

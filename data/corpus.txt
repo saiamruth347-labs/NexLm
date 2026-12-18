@@ -1,0 +1,15 @@
+Learning about language models begins with simple ideas. A computer stores words as numbers so that a neural network can work with them. A tokenizer divides text into small pieces called tokens, and an embedding turns each token into a vector of values.
+
+A neural network learns by making predictions, measuring its errors, and adjusting its weights. The loss is a number that summarizes how far predictions are from examples. Gradient descent changes the weights in a direction that usually reduces this loss. Repeating this process over many examples helps a model learn patterns.
+
+A transformer reads a sequence using attention. Each position can compare its query with keys from earlier positions and use the matching values to build a useful representation. A causal mask prevents a language model from looking at future tokens while it predicts the next one.
+
+Python is a useful language for experimenting with machine learning. NumPy provides arrays, while PyTorch provides tensors and automatic differentiation. Small experiments make it easier to understand shapes, matrix multiplication, activation functions, and training before studying large models.
+
+This original teaching corpus is deliberately small. A tiny model trained on it is a learning tool, not a capable assistant. Its purpose is to demonstrate tokenization, next-token prediction, attention, optimization, evaluation, and text generation on a local computer.
+
+An example sentence can be represented as a sequence of character IDs. The model sees a context and tries to predict the next character. If the context is "learn", it estimates which character could follow. The training target is the same sequence shifted by one position.
+
+Weights and biases are learned parameters. The learning rate, context length, number of attention heads, and number of layers are hyperparameters chosen before training. Temperature is an inference setting that changes how randomly the model samples its next token.
+
+Good experiments are repeatable. Set a random seed, keep a validation split separate from training examples, save checkpoints, and report measured results instead of guessing. A successful smoke test verifies that a small model can train, save, reload, and generate a sequence.

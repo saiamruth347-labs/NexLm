@@ -1,0 +1,795 @@
+{
+  "model_id": "HuggingFaceTB/SmolLM2-135M-Instruct",
+  "device": "cpu",
+  "precision": "float32",
+  "comparison_note": "Each model was loaded and evaluated sequentially on the same 20 prompts, system prompt, tokenizer chat template, and greedy generation settings. No model-quality improvement is inferred from loss or exact-match scores alone.",
+  "total_elapsed_seconds": 168.10580449999543,
+  "results": {
+    "base": {
+      "model": "base",
+      "adapter_dir": null,
+      "system_prompt": "You are a helpful AI tutor. Explain concepts clearly.",
+      "chat_template": "local SmolLM2 tokenizer template",
+      "generation": {
+        "max_new_tokens": 64,
+        "do_sample": false,
+        "temperature": 0.0
+      },
+      "model_load_seconds": 0.7309721000056015,
+      "validation_loss": 4.400362849235535,
+      "validation_perplexity": 81.4804284129385,
+      "objective_metrics": {
+        "exact_reference_matches": 0,
+        "exact_reference_count": 20,
+        "exact_reference_accuracy": 0.0,
+        "arithmetic_correct": 0,
+        "arithmetic_count": 4,
+        "arithmetic_accuracy": 0.0
+      },
+      "resources_before": {
+        "available_ram_gb": 6.5103912353515625,
+        "process_rss_gb": 0.3146171569824219
+      },
+      "resources_after_load": {
+        "available_ram_gb": 5.973201751708984,
+        "process_rss_gb": 0.8553848266601562
+      },
+      "resource_usage": {
+        "system_cpu_avg_percent": 46.99795918367347,
+        "system_cpu_peak_percent": 92.0,
+        "process_peak_rss_gb": 0.8980178833007812,
+        "system_available_ram_min_gb": 5.928524017333984
+      },
+      "responses": [
+        {
+          "index": 0,
+          "category": "original_test",
+          "expected": "It prevents each position in a decoder from attending to later tokens that it should predict rather than observe.",
+          "response": "A causal attention mask is a type of cognitive bias that prevents individuals from focusing on the underlying causes of a situation, leading to a distorted perception of the situation's causal relationship. This bias can lead to a false or misleading understanding of the situation, causing people to overlook important factors that might have contributed to the outcome.",
+          "generated_tokens": 64,
+          "elapsed_seconds": 2.148309700001846,
+          "tokens_per_second": 29.790863021260392,
+          "exact_reference_match": false,
+          "subjective_quality_review": "requires human review"
+        },
+        {
+          "index": 1,
+          "category": "original_test",
+          "expected": "It must provide `__iter__` and `__next__`, with `__next__` raising `StopIteration` when values are exhausted.",
+          "response": "An object implementing the `Iterator` interface must have the following characteristics:\n\n1. It must have a `next` method that returns the next item in the iterator.\n2. It must have a `reset` method that resets the iterator to the beginning of the sequence.\n3. It must have",
+          "generated_tokens": 64,
+          "elapsed_seconds": 2.053238499996951,
+          "tokens_per_second": 31.170270769857005,
+          "exact_reference_match": false,
+          "subjective_quality_review": "requires human review"
+        },
+        {
+          "index": 2,
+          "category": "original_test",
+          "expected": "A timeout bounds how long the program waits for a stalled server instead of hanging indefinitely.",
+          "response": "An HTTP request specifies a timeout to ensure that the server receives the requested data within a reasonable time frame. This is done to prevent the server from waiting indefinitely for the client to respond.\n\nWhen a client sends a request to a server, the server needs to wait for the client to send a response. If the",
+          "generated_tokens": 64,
+          "elapsed_seconds": 2.026733200000308,
+          "tokens_per_second": 31.577910698847916,
+          "exact_reference_match": false,
+          "subjective_quality_review": "requires human review"
+        },
+        {
+          "index": 3,
+          "category": "original_test",
+          "expected": "Record prompt and output token counts, elapsed time, tokens per second, model settings, and the hardware used.",
+          "response": "When comparing two inference runs, the most common measurements used are:\n\n1. **Mean**: The mean of the two runs is calculated by adding the values and dividing by the number of runs. This gives you an idea of the central tendency of the data.\n\n2. **Median**: The median is the middle",
+          "generated_tokens": 64,
+          "elapsed_seconds": 1.9722096000041347,
+          "tokens_per_second": 32.450911911120315,
+          "exact_reference_match": false,
+          "subjective_quality_review": "requires human review"
+        },
+        {
+          "index": 4,
+          "category": "original_test",
+          "expected": "A multimodal system can process or produce more than one data type, such as text together with images or audio.",
+          "response": "Multimodal AI refers to a type of AI that can process and analyze data from multiple sources, such as images, videos, audio, and text, to gain a more comprehensive understanding of the data. This type of AI is often used in applications that require a wide range of data, such as image recognition, natural",
+          "generated_tokens": 64,
+          "elapsed_seconds": 2.1984735000005458,
+          "tokens_per_second": 29.111108230317132,
+          "exact_reference_match": false,
+          "subjective_quality_review": "requires human review"
+        },
+        {
+          "index": 5,
+          "category": "original_test",
+          "expected": "It limits how many tokens the model can consider in one input sequence, including any prompt and supplied history.",
+          "response": "In a language model, a context limit is a constraint that restricts the amount of information that can be provided to the model. It is a limitation that prevents the model from providing too much information or information that is too broad or too narrow.\n\nIn other words, a context limit restricts the amount of data that the",
+          "generated_tokens": 64,
+          "elapsed_seconds": 3.22114860000147,
+          "tokens_per_second": 19.868689075682752,
+          "exact_reference_match": false,
+          "subjective_quality_review": "requires human review"
+        },
+        {
+          "index": 6,
+          "category": "original_test",
+          "expected": "It is the maximum sequence length the model can process in one forward context.",
+          "response": "In a Transformer, a context window is a region of the input sequence that is not part of the current training set. It is a region of the input sequence that is not part of the current training set, and it is used to identify potential issues or outliers in the training data.\n\nIn other words,",
+          "generated_tokens": 64,
+          "elapsed_seconds": 3.2690772999994806,
+          "tokens_per_second": 19.577389620003835,
+          "exact_reference_match": false,
+          "subjective_quality_review": "requires human review"
+        },
+        {
+          "index": 7,
+          "category": "original_test",
+          "expected": "Raise a specific exception such as `ValueError` and include a message that explains which value was invalid.",
+          "response": "A Python function should handle an invalid input value by returning a specific value or raising an exception. Here's how you can do it:\n\n```python\ndef handle_invalid_input(input_value):\n    if input_value == None:\n        raise ValueError(\"Invalid input value\")\n    return input_value",
+          "generated_tokens": 64,
+          "elapsed_seconds": 3.1490712000013446,
+          "tokens_per_second": 20.32345283268688,
+          "exact_reference_match": false,
+          "subjective_quality_review": "requires human review"
+        },
+        {
+          "index": 8,
+          "category": "original_test",
+          "expected": "It is a parameter that callers must provide by name, which can make calls clearer and prevent positional mix-ups.",
+          "response": "A keyword-only function parameter is a function parameter that is passed by value, meaning it is passed by reference, rather than by reference. This means that the function is not passed by pointer, but rather by the function itself.\n\nIn other words, a keyword-only function parameter is passed by value, meaning",
+          "generated_tokens": 64,
+          "elapsed_seconds": 3.043624300000374,
+          "tokens_per_second": 21.027562436005038,
+          "exact_reference_match": false,
+          "subjective_quality_review": "requires human review"
+        },
+        {
+          "index": 9,
+          "category": "original_test",
+          "expected": "A fixed seed makes randomized operations reproducible, although software versions and hardware can still affect exact results.",
+          "response": "A random seed is a crucial component in data analysis as it helps in several ways:\n\n1. **Randomness**: Randomness is a fundamental concept in statistics and data analysis. Randomness ensures that the data is not biased towards any particular pattern or trend. By using a random seed, you can ensure that the same",
+          "generated_tokens": 64,
+          "elapsed_seconds": 2.994960299998638,
+          "tokens_per_second": 21.369231505348868,
+          "exact_reference_match": false,
+          "subjective_quality_review": "requires human review"
+        },
+        {
+          "index": 10,
+          "category": "arithmetic_regression",
+          "expected": "223",
+          "response": "156 + 67 = 121.",
+          "generated_tokens": 14,
+          "elapsed_seconds": 0.7348793000055593,
+          "tokens_per_second": 19.05074751716927,
+          "exact_reference_match": false,
+          "subjective_quality_review": "requires human review",
+          "arithmetic_correct": false
+        },
+        {
+          "index": 11,
+          "category": "arithmetic_regression",
+          "expected": "5",
+          "response": "To add 2 and 3, we need to follow the order of operations, which is:\n\nFirst, we perform the addition: 2 + 3 = 5.\n\nNext, we perform the subtraction: 3 - 2 = 1.\n\nFinally, we add the result",
+          "generated_tokens": 64,
+          "elapsed_seconds": 2.988178899999184,
+          "tokens_per_second": 21.417727031007907,
+          "exact_reference_match": false,
+          "subjective_quality_review": "requires human review",
+          "arithmetic_correct": false
+        },
+        {
+          "index": 12,
+          "category": "conversation_regression",
+          "expected": "223",
+          "response": "156 + 67 = 223",
+          "generated_tokens": 13,
+          "elapsed_seconds": 0.7784336999975494,
+          "tokens_per_second": 16.700201956879468,
+          "exact_reference_match": false,
+          "subjective_quality_review": "requires human review",
+          "arithmetic_correct": false
+        },
+        {
+          "index": 13,
+          "category": "greeting_regression",
+          "expected": "Hello! How can I help you today?",
+          "response": "Hello! I'm here to help with any math or science-related questions or problems you might have. Whether you're working on a homework assignment, practicing a math problem, or just need some help understanding a concept, I'm here to assist you. What's on your mind?",
+          "generated_tokens": 58,
+          "elapsed_seconds": 2.6724142000020947,
+          "tokens_per_second": 21.703222501943948,
+          "exact_reference_match": false,
+          "subjective_quality_review": "requires human review"
+        },
+        {
+          "index": 14,
+          "category": "instruction_following",
+          "expected": "The result is apple, pear, plum.",
+          "response": "Pears are the best fruits to eat.",
+          "generated_tokens": 10,
+          "elapsed_seconds": 0.5245099999956437,
+          "tokens_per_second": 19.06541343364865,
+          "exact_reference_match": false,
+          "subjective_quality_review": "requires human review"
+        },
+        {
+          "index": 15,
+          "category": "python_cs",
+          "expected": "Decorators can obscure call behavior, so preserve metadata and document important effects.",
+          "response": "One limitation of Python decorators is that they can be limited to a single function or method. If you need to apply decorators to multiple functions or methods, you may need to use a decorator pattern or a decorator-based approach.",
+          "generated_tokens": 48,
+          "elapsed_seconds": 2.2616192000059527,
+          "tokens_per_second": 21.22373209418883,
+          "exact_reference_match": false,
+          "subjective_quality_review": "requires human review"
+        },
+        {
+          "index": 16,
+          "category": "ai_ml",
+          "expected": "Nearby vectors are not guaranteed to express a human-interpretable relationship.",
+          "response": "One limitation of embedding is that it can lead to a lack of clarity and precision in the output. For example, if the input data is too large or complex, the output may not be able to represent it accurately, leading to incorrect or misleading results. This can be particularly problematic when dealing with large datasets or complex models",
+          "generated_tokens": 64,
+          "elapsed_seconds": 2.959379399995669,
+          "tokens_per_second": 21.62615580823928,
+          "exact_reference_match": false,
+          "subjective_quality_review": "requires human review"
+        },
+        {
+          "index": 17,
+          "category": "arithmetic",
+          "expected": "25.6",
+          "response": "To evaluate 10% of 256, we need to find 10% of 256 and then divide it by 100.\n\n10% of 256 is 0.10 * 256 = 25.6.",
+          "generated_tokens": 64,
+          "elapsed_seconds": 3.0499792999980855,
+          "tokens_per_second": 20.98374897168652,
+          "exact_reference_match": false,
+          "subjective_quality_review": "requires human review",
+          "arithmetic_correct": false
+        },
+        {
+          "index": 18,
+          "category": "conversation_context",
+          "expected": "Quantization represents model values with fewer bits than the original representation.",
+          "response": "Changing subjects is a technique used in photography where the subject of the photograph is changed to another subject.",
+          "generated_tokens": 21,
+          "elapsed_seconds": 1.1134965000019292,
+          "tokens_per_second": 18.85951145779409,
+          "exact_reference_match": false,
+          "subjective_quality_review": "requires human review"
+        },
+        {
+          "index": 19,
+          "category": "reasoning",
+          "expected": "We cannot establish causation from correlation alone.",
+          "response": "From the fact that the two measurements changed together, we can conclude that the cause of the change is the same. This is because the measurements are measuring the same quantity, and the cause is the same quantity as the effect.\n\nIn other words, the cause is the same as the effect, and the measurements are",
+          "generated_tokens": 64,
+          "elapsed_seconds": 3.19701399999758,
+          "tokens_per_second": 20.018679930725497,
+          "exact_reference_match": false,
+          "subjective_quality_review": "requires human review"
+        }
+      ]
+    },
+    "five_step_lora": {
+      "model": "five_step_lora",
+      "adapter_dir": "adapters\\SmolLM2-135M-Instruct-lora-r4",
+      "system_prompt": "You are a helpful AI tutor. Explain concepts clearly.",
+      "chat_template": "local SmolLM2 tokenizer template",
+      "generation": {
+        "max_new_tokens": 64,
+        "do_sample": false,
+        "temperature": 0.0
+      },
+      "model_load_seconds": 0.836263000004692,
+      "validation_loss": 4.34776930809021,
+      "validation_perplexity": 77.3058249674654,
+      "objective_metrics": {
+        "exact_reference_matches": 0,
+        "exact_reference_count": 20,
+        "exact_reference_accuracy": 0.0,
+        "arithmetic_correct": 0,
+        "arithmetic_count": 4,
+        "arithmetic_accuracy": 0.0
+      },
+      "resources_before": {
+        "available_ram_gb": 5.971534729003906,
+        "process_rss_gb": 0.8552780151367188
+      },
+      "resources_after_load": {
+        "available_ram_gb": 5.930919647216797,
+        "process_rss_gb": 0.8875923156738281
+      },
+      "resource_usage": {
+        "system_cpu_avg_percent": 46.62459016393443,
+        "system_cpu_peak_percent": 99.8,
+        "process_peak_rss_gb": 0.9250030517578125,
+        "system_available_ram_min_gb": 5.895580291748047
+      },
+      "responses": [
+        {
+          "index": 0,
+          "category": "original_test",
+          "expected": "It prevents each position in a decoder from attending to later tokens that it should predict rather than observe.",
+          "response": "A causal attention mask prevents the perception of a causal relationship between two events or variables by creating a false impression of a causal connection. It is a type of cognitive bias that can lead people to misinterpret or overlook causal relationships.\n\nWhen a causal attention mask is present, people may focus on the correlation between two events",
+          "generated_tokens": 64,
+          "elapsed_seconds": 3.337112100001832,
+          "tokens_per_second": 19.178258950295636,
+          "exact_reference_match": false,
+          "subjective_quality_review": "requires human review"
+        },
+        {
+          "index": 1,
+          "category": "original_test",
+          "expected": "It must provide `__iter__` and `__next__`, with `__next__` raising `StopIteration` when values are exhausted.",
+          "response": "An object implementing the `Iterator` interface must have the following characteristics:\n\n1. It must have a `next` method that returns the next item in the iterator.\n2. It must have a `reset` method that resets the iterator to the beginning of the sequence.\n3. It must have",
+          "generated_tokens": 64,
+          "elapsed_seconds": 3.2548428000009153,
+          "tokens_per_second": 19.663007995342202,
+          "exact_reference_match": false,
+          "subjective_quality_review": "requires human review"
+        },
+        {
+          "index": 2,
+          "category": "original_test",
+          "expected": "A timeout bounds how long the program waits for a stalled server instead of hanging indefinitely.",
+          "response": "An HTTP request specifies a timeout to ensure that the server receives the requested data within a reasonable time frame. This is done to prevent the server from waiting indefinitely for the client to respond.\n\nWhen a client sends a request to a server, the server needs to wait for the client to send a response before it can",
+          "generated_tokens": 64,
+          "elapsed_seconds": 3.273185799997009,
+          "tokens_per_second": 19.552816097411423,
+          "exact_reference_match": false,
+          "subjective_quality_review": "requires human review"
+        },
+        {
+          "index": 3,
+          "category": "original_test",
+          "expected": "Record prompt and output token counts, elapsed time, tokens per second, model settings, and the hardware used.",
+          "response": "When comparing two inference runs, the most common measurements used are:\n\n1. **Mean**: The mean of the two runs is used to compare the performance of the two models. It provides a single value that represents the average performance of the two models.\n\n2. **Standard Deviation (SD)**: The SD",
+          "generated_tokens": 64,
+          "elapsed_seconds": 3.3160470000002533,
+          "tokens_per_second": 19.300088328059015,
+          "exact_reference_match": false,
+          "subjective_quality_review": "requires human review"
+        },
+        {
+          "index": 4,
+          "category": "original_test",
+          "expected": "A multimodal system can process or produce more than one data type, such as text together with images or audio.",
+          "response": "Multimodal AI refers to a type of AI that can process and analyze data from multiple sources, such as images, videos, audio, and text, to gain a more comprehensive understanding of the data. This type of AI is often used in applications that require a wide range of data, such as image recognition, natural",
+          "generated_tokens": 64,
+          "elapsed_seconds": 3.2619173000057344,
+          "tokens_per_second": 19.620362539506285,
+          "exact_reference_match": false,
+          "subjective_quality_review": "requires human review"
+        },
+        {
+          "index": 5,
+          "category": "original_test",
+          "expected": "It limits how many tokens the model can consider in one input sequence, including any prompt and supplied history.",
+          "response": "In a language model, a context limit is a constraint that restricts the amount of information that can be provided to the model. It is a limitation that prevents the model from providing too much information or information that is too broad or too narrow.\n\nIn other words, a context limit restricts the amount of data that the",
+          "generated_tokens": 64,
+          "elapsed_seconds": 3.357223300001351,
+          "tokens_per_second": 19.063372996361082,
+          "exact_reference_match": false,
+          "subjective_quality_review": "requires human review"
+        },
+        {
+          "index": 6,
+          "category": "original_test",
+          "expected": "It is the maximum sequence length the model can process in one forward context.",
+          "response": "In a Transformer, a context window is a region of the input sequence that is not part of the current training set. It is a region of the input sequence that is not part of the current training set, and it is used to identify potential issues or outliers in the training data.\n\nIn other words,",
+          "generated_tokens": 64,
+          "elapsed_seconds": 3.333595799995237,
+          "tokens_per_second": 19.19848831105782,
+          "exact_reference_match": false,
+          "subjective_quality_review": "requires human review"
+        },
+        {
+          "index": 7,
+          "category": "original_test",
+          "expected": "Raise a specific exception such as `ValueError` and include a message that explains which value was invalid.",
+          "response": "A Python function should handle an invalid input value by returning a specific value or raising an exception. Here's how you can do it:\n\n```python\ndef handle_invalid_input(input_value):\n    if input_value == None:\n        raise ValueError(\"Invalid input value\")\n    return input_value",
+          "generated_tokens": 64,
+          "elapsed_seconds": 3.2778229000032297,
+          "tokens_per_second": 19.52515494352576,
+          "exact_reference_match": false,
+          "subjective_quality_review": "requires human review"
+        },
+        {
+          "index": 8,
+          "category": "original_test",
+          "expected": "It is a parameter that callers must provide by name, which can make calls clearer and prevent positional mix-ups.",
+          "response": "A keyword-only function parameter is a function parameter that is passed by value, meaning it is passed by reference, rather than by reference. This means that the function is not passed by pointer, but rather by the function itself.\n\nIn other words, a keyword-only function parameter is passed by value, meaning",
+          "generated_tokens": 64,
+          "elapsed_seconds": 3.166120599998976,
+          "tokens_per_second": 20.214012062591898,
+          "exact_reference_match": false,
+          "subjective_quality_review": "requires human review"
+        },
+        {
+          "index": 9,
+          "category": "original_test",
+          "expected": "A fixed seed makes randomized operations reproducible, although software versions and hardware can still affect exact results.",
+          "response": "A random seed is a crucial component in data analysis as it helps in several ways:\n\n1. **Randomness**: Randomness is a fundamental concept in statistics and data analysis. Randomness ensures that the data is not biased towards any particular pattern or trend. By using a random seed, you can ensure that the same",
+          "generated_tokens": 64,
+          "elapsed_seconds": 3.4902177000039956,
+          "tokens_per_second": 18.33696505519605,
+          "exact_reference_match": false,
+          "subjective_quality_review": "requires human review"
+        },
+        {
+          "index": 10,
+          "category": "arithmetic_regression",
+          "expected": "223",
+          "response": "156 + 67 = 121.",
+          "generated_tokens": 14,
+          "elapsed_seconds": 0.8471629999985453,
+          "tokens_per_second": 16.5257453406535,
+          "exact_reference_match": false,
+          "subjective_quality_review": "requires human review",
+          "arithmetic_correct": false
+        },
+        {
+          "index": 11,
+          "category": "arithmetic_regression",
+          "expected": "5",
+          "response": "To add 2 and 3, we need to follow the order of operations, which is:\n\nFirst, we perform the addition: 2 + 3 = 5.\n\nNext, we perform the subtraction: 3 - 2 = 1.\n\nFinally, we add the result",
+          "generated_tokens": 64,
+          "elapsed_seconds": 3.4502008000054047,
+          "tokens_per_second": 18.54964499454633,
+          "exact_reference_match": false,
+          "subjective_quality_review": "requires human review",
+          "arithmetic_correct": false
+        },
+        {
+          "index": 12,
+          "category": "conversation_regression",
+          "expected": "223",
+          "response": "156 + 67 = 223",
+          "generated_tokens": 13,
+          "elapsed_seconds": 0.8902115000018966,
+          "tokens_per_second": 14.603271245060643,
+          "exact_reference_match": false,
+          "subjective_quality_review": "requires human review",
+          "arithmetic_correct": false
+        },
+        {
+          "index": 13,
+          "category": "greeting_regression",
+          "expected": "Hello! How can I help you today?",
+          "response": "Hello! I'm here to help with any math or science-related questions or problems you might have. Whether you're working on a homework assignment, practicing a math problem, or just need some help understanding a concept, I'm here to assist you. What's on your mind?",
+          "generated_tokens": 58,
+          "elapsed_seconds": 3.0445595999990474,
+          "tokens_per_second": 19.050374313584843,
+          "exact_reference_match": false,
+          "subjective_quality_review": "requires human review"
+        },
+        {
+          "index": 14,
+          "category": "instruction_following",
+          "expected": "The result is apple, pear, plum.",
+          "response": "Pears are the best fruits to eat.",
+          "generated_tokens": 10,
+          "elapsed_seconds": 0.623616700002458,
+          "tokens_per_second": 16.035491031527197,
+          "exact_reference_match": false,
+          "subjective_quality_review": "requires human review"
+        },
+        {
+          "index": 15,
+          "category": "python_cs",
+          "expected": "Decorators can obscure call behavior, so preserve metadata and document important effects.",
+          "response": "One limitation of Python decorators is that they can be limited to a single function or method. If you need to apply decorators to multiple functions or methods, you may need to use a decorator library like decorators.py or a decorator-based approach.",
+          "generated_tokens": 53,
+          "elapsed_seconds": 2.834189500004868,
+          "tokens_per_second": 18.700231582930133,
+          "exact_reference_match": false,
+          "subjective_quality_review": "requires human review"
+        },
+        {
+          "index": 16,
+          "category": "ai_ml",
+          "expected": "Nearby vectors are not guaranteed to express a human-interpretable relationship.",
+          "response": "One limitation of embedding is that it can lead to a lack of clarity and precision in the output. For example, if the input data is too large or complex, the output may not be as straightforward or intuitive as the original data. This can be particularly problematic when dealing with large datasets or complex models.",
+          "generated_tokens": 62,
+          "elapsed_seconds": 3.261397599999327,
+          "tokens_per_second": 19.01025499007321,
+          "exact_reference_match": false,
+          "subjective_quality_review": "requires human review"
+        },
+        {
+          "index": 17,
+          "category": "arithmetic",
+          "expected": "25.6",
+          "response": "To evaluate 10% of 256, we need to find 10% of 256 and then divide it by 100.\n\n10% of 256 is 0.10 * 256 = 25.6.",
+          "generated_tokens": 64,
+          "elapsed_seconds": 3.386753699996916,
+          "tokens_per_second": 18.89715216080174,
+          "exact_reference_match": false,
+          "subjective_quality_review": "requires human review",
+          "arithmetic_correct": false
+        },
+        {
+          "index": 18,
+          "category": "conversation_context",
+          "expected": "Quantization represents model values with fewer bits than the original representation.",
+          "response": "Changing subjects is a technique used in photography where the subject of the photograph is changed to another subject.",
+          "generated_tokens": 21,
+          "elapsed_seconds": 1.2363566999993054,
+          "tokens_per_second": 16.9853894106869,
+          "exact_reference_match": false,
+          "subjective_quality_review": "requires human review"
+        },
+        {
+          "index": 19,
+          "category": "reasoning",
+          "expected": "We cannot establish causation from correlation alone.",
+          "response": "From the fact that the two measurements changed together, we can conclude that the cause of the change is the same. This is because the measurements are measuring the same quantity, and the cause is the same quantity as the effect.\n\nIn other words, the cause is the same as the effect, and the measurements are",
+          "generated_tokens": 64,
+          "elapsed_seconds": 3.3185593000016524,
+          "tokens_per_second": 19.285477285268982,
+          "exact_reference_match": false,
+          "subjective_quality_review": "requires human review"
+        }
+      ]
+    },
+    "twenty_step_lora": {
+      "model": "twenty_step_lora",
+      "adapter_dir": "adapters\\SmolLM2-135M-Instruct-lora-epoch1-manual",
+      "system_prompt": "You are a helpful AI tutor. Explain concepts clearly.",
+      "chat_template": "local SmolLM2 tokenizer template",
+      "generation": {
+        "max_new_tokens": 64,
+        "do_sample": false,
+        "temperature": 0.0
+      },
+      "model_load_seconds": 0.755181000000448,
+      "validation_loss": 4.023696947097778,
+      "validation_perplexity": 55.90741098297771,
+      "objective_metrics": {
+        "exact_reference_matches": 0,
+        "exact_reference_count": 20,
+        "exact_reference_accuracy": 0.0,
+        "arithmetic_correct": 0,
+        "arithmetic_count": 4,
+        "arithmetic_accuracy": 0.0
+      },
+      "resources_before": {
+        "available_ram_gb": 5.9592132568359375,
+        "process_rss_gb": 0.8660354614257812
+      },
+      "resources_after_load": {
+        "available_ram_gb": 5.907627105712891,
+        "process_rss_gb": 0.9171562194824219
+      },
+      "resource_usage": {
+        "system_cpu_avg_percent": 51.86725663716814,
+        "system_cpu_peak_percent": 88.1,
+        "process_peak_rss_gb": 0.9915351867675781,
+        "system_available_ram_min_gb": 5.680534362792969
+      },
+      "responses": [
+        {
+          "index": 0,
+          "category": "original_test",
+          "expected": "It prevents each position in a decoder from attending to later tokens that it should predict rather than observe.",
+          "response": "A causal attention mask prevents the perception of a causal relationship between two events or variables. It helps to avoid the misinterpretation of correlation as causation. By ignoring the correlation between two events, the mask prevents the false assumption that one event causes the other.",
+          "generated_tokens": 51,
+          "elapsed_seconds": 2.6944132999997237,
+          "tokens_per_second": 18.928053836434533,
+          "exact_reference_match": false,
+          "subjective_quality_review": "requires human review"
+        },
+        {
+          "index": 1,
+          "category": "original_test",
+          "expected": "It must provide `__iter__` and `__next__`, with `__next__` raising `StopIteration` when values are exhausted.",
+          "response": "To act as an iterator, an object must implement the `Iterator` interface. This interface defines the following methods:\n\n1. `__iter__`: Returns an iterator object that can be used to iterate over the elements of the object.\n2. `__next__`: Returns the next element from the iterator",
+          "generated_tokens": 64,
+          "elapsed_seconds": 3.3252413000009255,
+          "tokens_per_second": 19.246723538524012,
+          "exact_reference_match": false,
+          "subjective_quality_review": "requires human review"
+        },
+        {
+          "index": 2,
+          "category": "original_test",
+          "expected": "A timeout bounds how long the program waits for a stalled server instead of hanging indefinitely.",
+          "response": "An HTTP request specifies a timeout to ensure that the server receives the requested data within a reasonable time frame. This is done to prevent the server from waiting indefinitely for the client to respond. \n\nFor example, if you want to send a 1000 bytes of data to a server, you would specify a",
+          "generated_tokens": 64,
+          "elapsed_seconds": 3.3219058999966364,
+          "tokens_per_second": 19.266048445281008,
+          "exact_reference_match": false,
+          "subjective_quality_review": "requires human review"
+        },
+        {
+          "index": 3,
+          "category": "original_test",
+          "expected": "Record prompt and output token counts, elapsed time, tokens per second, model settings, and the hardware used.",
+          "response": "When comparing two inference runs, the most common measurements used are:\n\n1. **Mean**: The mean of the two runs is used to compare the performance of the two models. It gives you an idea of the overall performance of the two models.\n\n2. **Standard Deviation (SD)**: The SD is",
+          "generated_tokens": 64,
+          "elapsed_seconds": 3.3815632999976515,
+          "tokens_per_second": 18.926157614747133,
+          "exact_reference_match": false,
+          "subjective_quality_review": "requires human review"
+        },
+        {
+          "index": 4,
+          "category": "original_test",
+          "expected": "A multimodal system can process or produce more than one data type, such as text together with images or audio.",
+          "response": "Multimodal AI refers to a type of AI that can process and analyze data from multiple sources, such as images, videos, text, and audio, to gain a more comprehensive understanding of the data. This type of AI is often used in applications that require a wide range of data, such as image recognition, natural",
+          "generated_tokens": 64,
+          "elapsed_seconds": 3.626917699999467,
+          "tokens_per_second": 17.645837400724425,
+          "exact_reference_match": false,
+          "subjective_quality_review": "requires human review"
+        },
+        {
+          "index": 5,
+          "category": "original_test",
+          "expected": "It limits how many tokens the model can consider in one input sequence, including any prompt and supplied history.",
+          "response": "In a language model, a context limit is a constraint that restricts the amount of information that can be stored in a memory. It is a limitation on the amount of data that can be stored in a memory, such as a set of words or a set of sentences, and is often used to prevent overfitting or to",
+          "generated_tokens": 64,
+          "elapsed_seconds": 4.134051400003955,
+          "tokens_per_second": 15.481181486988472,
+          "exact_reference_match": false,
+          "subjective_quality_review": "requires human review"
+        },
+        {
+          "index": 6,
+          "category": "original_test",
+          "expected": "It is the maximum sequence length the model can process in one forward context.",
+          "response": "In a Transformer, a context window is a region of the input sequence that is not part of the current training set. It is a region of the input sequence that is not part of the current training set, and it is used to identify the most relevant features in the input sequence.\n\nIn other words,",
+          "generated_tokens": 64,
+          "elapsed_seconds": 3.7593951000017114,
+          "tokens_per_second": 17.024015379487743,
+          "exact_reference_match": false,
+          "subjective_quality_review": "requires human review"
+        },
+        {
+          "index": 7,
+          "category": "original_test",
+          "expected": "Raise a specific exception such as `ValueError` and include a message that explains which value was invalid.",
+          "response": "A Python function should handle an invalid input value by returning a specific value or raising an exception. Here's how you can do it:\n\n```python\ndef handle_invalid_input(input_value):\n    if input_value == None:\n        raise ValueError(\"Invalid input value\")\n    return input_value",
+          "generated_tokens": 64,
+          "elapsed_seconds": 3.3504046999951242,
+          "tokens_per_second": 19.102169955794636,
+          "exact_reference_match": false,
+          "subjective_quality_review": "requires human review"
+        },
+        {
+          "index": 8,
+          "category": "original_test",
+          "expected": "It is a parameter that callers must provide by name, which can make calls clearer and prevent positional mix-ups.",
+          "response": "A keyword-only function parameter is a function parameter that is passed by value, meaning it is passed by reference, rather than by reference. This means that the function is not passed by pointer, but rather by value.\n\nIn other words, the function is passed by value, meaning that the function is passed by",
+          "generated_tokens": 64,
+          "elapsed_seconds": 3.1631533000036143,
+          "tokens_per_second": 20.23297448148557,
+          "exact_reference_match": false,
+          "subjective_quality_review": "requires human review"
+        },
+        {
+          "index": 9,
+          "category": "original_test",
+          "expected": "A fixed seed makes randomized operations reproducible, although software versions and hardware can still affect exact results.",
+          "response": "A random seed is a crucial component in data analysis as it helps in ensuring that the same data is collected and analyzed. Here's how it works:\n\nWhen you generate a random number, it's a random number between 0 and 1. This is because the number 0 and 1 are not truly",
+          "generated_tokens": 64,
+          "elapsed_seconds": 3.199716900002386,
+          "tokens_per_second": 20.00176953153333,
+          "exact_reference_match": false,
+          "subjective_quality_review": "requires human review"
+        },
+        {
+          "index": 10,
+          "category": "arithmetic_regression",
+          "expected": "223",
+          "response": "156 + 67 = 121",
+          "generated_tokens": 13,
+          "elapsed_seconds": 0.7741356000042288,
+          "tokens_per_second": 16.792923616907668,
+          "exact_reference_match": false,
+          "subjective_quality_review": "requires human review",
+          "arithmetic_correct": false
+        },
+        {
+          "index": 11,
+          "category": "arithmetic_regression",
+          "expected": "5",
+          "response": "To add 2 and 3, we need to follow the order of operations, which is:\n\nFirst, we perform the addition: 2 + 3 = 5.\n\nNext, we perform the subtraction: 3 - 2 = 1.\n\nFinally, we add the result",
+          "generated_tokens": 64,
+          "elapsed_seconds": 3.3983039000013378,
+          "tokens_per_second": 18.83292427142105,
+          "exact_reference_match": false,
+          "subjective_quality_review": "requires human review",
+          "arithmetic_correct": false
+        },
+        {
+          "index": 12,
+          "category": "conversation_regression",
+          "expected": "223",
+          "response": "156 + 67 = 223",
+          "generated_tokens": 13,
+          "elapsed_seconds": 0.8332618000058574,
+          "tokens_per_second": 15.601339218848887,
+          "exact_reference_match": false,
+          "subjective_quality_review": "requires human review",
+          "arithmetic_correct": false
+        },
+        {
+          "index": 13,
+          "category": "greeting_regression",
+          "expected": "Hello! How can I help you today?",
+          "response": "Hello! I'm here to help with math problems. What's your question or problem?",
+          "generated_tokens": 19,
+          "elapsed_seconds": 0.9560050000000047,
+          "tokens_per_second": 19.8743730419819,
+          "exact_reference_match": false,
+          "subjective_quality_review": "requires human review"
+        },
+        {
+          "index": 14,
+          "category": "instruction_following",
+          "expected": "The result is apple, pear, plum.",
+          "response": "Pears are the best fruits to eat.",
+          "generated_tokens": 10,
+          "elapsed_seconds": 0.5964760000060778,
+          "tokens_per_second": 16.765133886188387,
+          "exact_reference_match": false,
+          "subjective_quality_review": "requires human review"
+        },
+        {
+          "index": 15,
+          "category": "python_cs",
+          "expected": "Decorators can obscure call behavior, so preserve metadata and document important effects.",
+          "response": "One limitation of Python decorators is that they can only be used with functions. They are not suitable for reusable code that needs to be executed multiple times.",
+          "generated_tokens": 32,
+          "elapsed_seconds": 1.69053829999757,
+          "tokens_per_second": 18.928882001694962,
+          "exact_reference_match": false,
+          "subjective_quality_review": "requires human review"
+        },
+        {
+          "index": 16,
+          "category": "ai_ml",
+          "expected": "Nearby vectors are not guaranteed to express a human-interpretable relationship.",
+          "response": "One limitation of embedding is that it can be difficult to ensure that the embedding is accurate and reliable. This can be due to various factors such as the complexity of the data, the quality of the data, or the presence of biases in the data.",
+          "generated_tokens": 51,
+          "elapsed_seconds": 2.5774493999997503,
+          "tokens_per_second": 19.78700338404507,
+          "exact_reference_match": false,
+          "subjective_quality_review": "requires human review"
+        },
+        {
+          "index": 17,
+          "category": "arithmetic",
+          "expected": "25.6",
+          "response": "To evaluate 10% of 256, we need to find 10% of 256 and then divide it by 100.\n\n10% of 256 is 0.10 * 256 = 25.6.",
+          "generated_tokens": 64,
+          "elapsed_seconds": 3.270456700003706,
+          "tokens_per_second": 19.569132347762768,
+          "exact_reference_match": false,
+          "subjective_quality_review": "requires human review",
+          "arithmetic_correct": false
+        },
+        {
+          "index": 18,
+          "category": "conversation_context",
+          "expected": "Quantization represents model values with fewer bits than the original representation.",
+          "response": "Changing subjects is a technique used in photography where the subject of the photograph is changed to another subject.",
+          "generated_tokens": 21,
+          "elapsed_seconds": 1.1991800000032526,
+          "tokens_per_second": 17.511966510401308,
+          "exact_reference_match": false,
+          "subjective_quality_review": "requires human review"
+        },
+        {
+          "index": 19,
+          "category": "reasoning",
+          "expected": "We cannot establish causation from correlation alone.",
+          "response": "From the fact that the two measurements changed together, we can conclude that the cause of the change is the same. The measurements were not affected by each other, so the cause is the same.",
+          "generated_tokens": 40,
+          "elapsed_seconds": 2.0134651999978814,
+          "tokens_per_second": 19.866248495400907,
+          "exact_reference_match": false,
+          "subjective_quality_review": "requires human review"
+        }
+      ]
+    }
+  }
+}

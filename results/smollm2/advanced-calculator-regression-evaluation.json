@@ -1,0 +1,130 @@
+{
+  "status": "completed",
+  "evaluation_scope": "calculator-only arithmetic regression; not training data",
+  "dataset": "data\\advanced\\test.jsonl",
+  "model_only_results": {
+    "status": "not run",
+    "note": "No language model was loaded or scored by this script."
+  },
+  "tool_assisted_results": {
+    "tool": "restricted AST calculator",
+    "arithmetic_count": 10,
+    "arithmetic_numerically_correct": 10,
+    "arithmetic_numerical_accuracy": 1.0,
+    "arithmetic_numeric_only_responses": 10,
+    "arithmetic_numeric_only_rate": 1.0,
+    "exact_reference_matches": 10,
+    "responses": [
+      {
+        "index": 0,
+        "instruction": "Evaluate 10% of 256 and give the exact result.",
+        "expected": "25.6",
+        "parsed_expression": "10% of 256",
+        "response": "25.6",
+        "arithmetic_numerically_correct": true,
+        "arithmetic_numeric_only_format": true,
+        "exact_reference_match": true,
+        "error": null
+      },
+      {
+        "index": 1,
+        "instruction": "Compute 286 / 13. Reply with only the number.",
+        "expected": "22",
+        "parsed_expression": "286 / 13",
+        "response": "22",
+        "arithmetic_numerically_correct": true,
+        "arithmetic_numeric_only_format": true,
+        "exact_reference_match": true,
+        "error": null
+      },
+      {
+        "index": 2,
+        "instruction": "Calculate 1114 - 209; return the result as a number.",
+        "expected": "905",
+        "parsed_expression": "1114 - 209",
+        "response": "905",
+        "arithmetic_numerically_correct": true,
+        "arithmetic_numeric_only_format": true,
+        "exact_reference_match": true,
+        "error": null
+      },
+      {
+        "index": 3,
+        "instruction": "Compute 7 * 13. Reply with only the number.",
+        "expected": "91",
+        "parsed_expression": "7 * 13",
+        "response": "91",
+        "arithmetic_numerically_correct": true,
+        "arithmetic_numeric_only_format": true,
+        "exact_reference_match": true,
+        "error": null
+      },
+      {
+        "index": 4,
+        "instruction": "Work out 112 / 7 and state only the answer.",
+        "expected": "16",
+        "parsed_expression": "112 / 7",
+        "response": "16",
+        "arithmetic_numerically_correct": true,
+        "arithmetic_numeric_only_format": true,
+        "exact_reference_match": true,
+        "error": null
+      },
+      {
+        "index": 5,
+        "instruction": "Evaluate 322 / 14 and give the exact result.",
+        "expected": "23",
+        "parsed_expression": "322 / 14",
+        "response": "23",
+        "arithmetic_numerically_correct": true,
+        "arithmetic_numeric_only_format": true,
+        "exact_reference_match": true,
+        "error": null
+      },
+      {
+        "index": 6,
+        "instruction": "Calculate 220 / 11; return the result as a number.",
+        "expected": "20",
+        "parsed_expression": "220 / 11",
+        "response": "20",
+        "arithmetic_numerically_correct": true,
+        "arithmetic_numeric_only_format": true,
+        "exact_reference_match": true,
+        "error": null
+      },
+      {
+        "index": 7,
+        "instruction": "Compute 22 * 14. Reply with only the number.",
+        "expected": "308",
+        "parsed_expression": "22 * 14",
+        "response": "308",
+        "arithmetic_numerically_correct": true,
+        "arithmetic_numeric_only_format": true,
+        "exact_reference_match": true,
+        "error": null
+      },
+      {
+        "index": 8,
+        "instruction": "Evaluate 623 + 330 and give the exact result.",
+        "expected": "953",
+        "parsed_expression": "623 + 330",
+        "response": "953",
+        "arithmetic_numerically_correct": true,
+        "arithmetic_numeric_only_format": true,
+        "exact_reference_match": true,
+        "error": null
+      },
+      {
+        "index": 9,
+        "instruction": "Work out 792 - 125 and state only the answer.",
+        "expected": "667",
+        "parsed_expression": "792 - 125",
+        "response": "667",
+        "arithmetic_numerically_correct": true,
+        "arithmetic_numeric_only_format": true,
+        "exact_reference_match": true,
+        "error": null
+      }
+    ]
+  }
+}

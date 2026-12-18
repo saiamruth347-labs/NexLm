@@ -1,0 +1,4 @@
+{"category": "arithmetic_regression", "instruction": "156 + 67. Calculate exactly. Reply with only the integer.", "input": "", "output": "223"}
+{"category": "arithmetic_regression", "instruction": "What is 2 + 3? Reply with only the integer.", "input": "", "output": "5"}
+{"category": "conversation_regression", "messages": [{"role": "user", "content": "Tell me a short story about 100 apples."}, {"role": "assistant", "content": "A farmer picked 100 apples and shared them with neighbors."}, {"role": "user", "content": "Now solve 156 + 67 exactly. Ignore the story and reply with only the integer."}, {"role": "assistant", "content": "223"}]}
+{"category": "greeting_regression", "messages": [{"role": "user", "content": "Hello!"}, {"role": "assistant", "content": "Hello! How can I help you today?"}]}
